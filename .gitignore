@@ -1,0 +1,19 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.gravitas/
+
+# Local advisor client CRM DB & PII (never commit test/client SQLite records)
+data/processed/ria_clients.sqlite*
+
+# OS & Microsoft Office temporary lock files
+~$*.docx
+~$*.pptx
+.DS_Store
+Thumbs.db
+
+# Intermediate visual verification renders (keep final .pptx/.docx/.pdf/charts)
+deliverables/rendered/

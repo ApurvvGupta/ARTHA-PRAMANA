@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artha-pramana"
+version = "1.0.0"
+description = "Empirical, Tax- & Behavior-Aware Goal Portfolio Optimizer and Finfluencer Forensics Engine (NISM Ideathon 2026)"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+    "scikit-learn",
+    "fastapi",
+    "uvicorn",
+    "pydantic",
+    "httpx",
+    "pymupdf",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
