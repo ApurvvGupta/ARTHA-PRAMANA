@@ -1,0 +1,2493 @@
+{
+  "validation_metrics": {
+    "embargo_days": 370,
+    "walk_forward_panel_rows": 6992,
+    "unique_schemes_trained": 125,
+    "vol_12m_ensemble_oos_r2": 0.4,
+    "vol_12m_naive_oos_r2": 0.228,
+    "vol_12m_ensemble_rmse_pct": 4.472,
+    "vol_12m_naive_rmse_pct": 5.073,
+    "vol_12m_spearman_ic": 0.5322,
+    "maxdd_12m_ensemble_oos_r2": 0.077,
+    "maxdd_12m_naive_oos_r2": -0.7749,
+    "maxdd_12m_ensemble_rmse_pct": 7.884,
+    "maxdd_12m_naive_rmse_pct": 10.932,
+    "conformal_p90_coverage_pct": 88.9,
+    "rejected_raw_return_timing_note": "Strictly excluded raw 1Y return timing (OOS IC=0.019, R\u00b2=-0.977) & 63d macro crash timing (OOS AUC=0.451) due to empirical non-stationarity."
+  },
+  "category_vol_multipliers": {
+    "ELSS": 1.213,
+    "Flexi Cap": 1.17,
+    "Large Cap": 1.242,
+    "Index/ETF": 1.144,
+    "Small Cap": 0.982,
+    "Mid Cap": 1.046,
+    "Balanced Advantage": 1.28,
+    "Gilt": 1.038,
+    "Gold": 0.937,
+    "Multi Cap": 1.084,
+    "Sectoral/Thematic": 1.061,
+    "Multi Asset": 1.198
+  },
+  "hidden_style_drift_alerts": [
+    {
+      "scheme_code": 133386,
+      "scheme_name": "Motilal Oswal ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "mid_small_style_pct": 100.0,
+      "large_style_pct": 0.0,
+      "r2_style_fit": 0.798,
+      "warning": "Labeled ELSS, behaves 100.0% like Mid/Small Cap (R\u00b2=0.80)."
+    },
+    {
+      "scheme_code": 129046,
+      "scheme_name": "Motilal Oswal Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "mid_small_style_pct": 90.7,
+      "large_style_pct": 7.7,
+      "r2_style_fit": 0.785,
+      "warning": "Labeled Flexi Cap, behaves 90.7% like Mid/Small Cap (R\u00b2=0.79)."
+    },
+    {
+      "scheme_code": 139872,
+      "scheme_name": "Motilal Oswal Balanced Advantage Fund",
+      "sebi_category": "Balanced Advantage",
+      "mid_small_style_pct": 58.6,
+      "large_style_pct": 10.2,
+      "r2_style_fit": 0.633,
+      "warning": "Labeled Balanced Advantage, behaves 58.6% like Mid/Small Cap (R\u00b2=0.63)."
+    },
+    {
+      "scheme_code": 148745,
+      "scheme_name": "Kotak Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "mid_small_style_pct": 54.3,
+      "large_style_pct": 45.7,
+      "r2_style_fit": 0.897,
+      "warning": "Labeled Index/ETF, behaves 54.3% like Mid/Small Cap (R\u00b2=0.90)."
+    },
+    {
+      "scheme_code": 148945,
+      "scheme_name": "SBI Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "mid_small_style_pct": 54.3,
+      "large_style_pct": 45.7,
+      "r2_style_fit": 0.897,
+      "warning": "Labeled Index/ETF, behaves 54.3% like Mid/Small Cap (R\u00b2=0.90)."
+    },
+    {
+      "scheme_code": 120684,
+      "scheme_name": "ICICI Prudential Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "mid_small_style_pct": 54.2,
+      "large_style_pct": 45.8,
+      "r2_style_fit": 0.897,
+      "warning": "Labeled Index/ETF, behaves 54.2% like Mid/Small Cap (R\u00b2=0.90)."
+    },
+    {
+      "scheme_code": 146381,
+      "scheme_name": "DSP Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "mid_small_style_pct": 54.2,
+      "large_style_pct": 45.8,
+      "r2_style_fit": 0.897,
+      "warning": "Labeled Index/ETF, behaves 54.2% like Mid/Small Cap (R\u00b2=0.90)."
+    },
+    {
+      "scheme_code": 151160,
+      "scheme_name": "HSBC NIFTY NEXT 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "mid_small_style_pct": 54.1,
+      "large_style_pct": 45.9,
+      "r2_style_fit": 0.896,
+      "warning": "Labeled Index/ETF, behaves 54.1% like Mid/Small Cap (R\u00b2=0.90)."
+    },
+    {
+      "scheme_code": 151379,
+      "scheme_name": "ITI Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "mid_small_style_pct": 49.5,
+      "large_style_pct": 49.4,
+      "r2_style_fit": 0.945,
+      "warning": "Labeled Flexi Cap, behaves 49.5% like Mid/Small Cap (R\u00b2=0.94)."
+    },
+    {
+      "scheme_code": 120843,
+      "scheme_name": "Quant Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "mid_small_style_pct": 44.6,
+      "large_style_pct": 55.4,
+      "r2_style_fit": 0.831,
+      "warning": "Labeled Flexi Cap, behaves 44.6% like Mid/Small Cap (R\u00b2=0.83)."
+    },
+    {
+      "scheme_code": 150387,
+      "scheme_name": "Baroda BNP Paribas Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "mid_small_style_pct": 44.5,
+      "large_style_pct": 50.4,
+      "r2_style_fit": 0.945,
+      "warning": "Labeled Flexi Cap, behaves 44.5% like Mid/Small Cap (R\u00b2=0.94)."
+    },
+    {
+      "scheme_code": 120847,
+      "scheme_name": "Quant ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "mid_small_style_pct": 43.4,
+      "large_style_pct": 56.6,
+      "r2_style_fit": 0.843,
+      "warning": "Labeled ELSS, behaves 43.4% like Mid/Small Cap (R\u00b2=0.84)."
+    },
+    {
+      "scheme_code": 150159,
+      "scheme_name": "Baroda BNP Paribas ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "mid_small_style_pct": 40.1,
+      "large_style_pct": 56.4,
+      "r2_style_fit": 0.949,
+      "warning": "Labeled ELSS, behaves 40.1% like Mid/Small Cap (R\u00b2=0.95)."
+    }
+  ],
+  "scheme_profiles": {
+    "100480": {
+      "scheme_code": 100480,
+      "scheme_name": "Taurus ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 10.92,
+      "ml_pred_fwd_vol_12m_pct": 13.29,
+      "ml_pred_fwd_maxdd_12m_pct": -14.18,
+      "conformal_p90_crash_bound_pct": -22.6,
+      "rbsa_style": {
+        "large_pct": 78.9,
+        "mid_small_pct": 7.9,
+        "cash_arb_pct": 13.2,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.869
+      },
+      "hidden_mid_small_drift": false
+    },
+    "101762": {
+      "scheme_code": 101762,
+      "scheme_name": "HDFC Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 11.13,
+      "ml_pred_fwd_vol_12m_pct": 13.33,
+      "ml_pred_fwd_maxdd_12m_pct": -13.78,
+      "conformal_p90_crash_bound_pct": -22.21,
+      "rbsa_style": {
+        "large_pct": 81.9,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 18.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.913
+      },
+      "hidden_mid_small_drift": false
+    },
+    "103166": {
+      "scheme_code": 103166,
+      "scheme_name": "Aditya Birla Sun Life Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 10.71,
+      "ml_pred_fwd_vol_12m_pct": 12.84,
+      "ml_pred_fwd_maxdd_12m_pct": -12.7,
+      "conformal_p90_crash_bound_pct": -21.12,
+      "rbsa_style": {
+        "large_pct": 76.6,
+        "mid_small_pct": 14.1,
+        "cash_arb_pct": 9.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.958
+      },
+      "hidden_mid_small_drift": false
+    },
+    "103734": {
+      "scheme_code": 103734,
+      "scheme_name": "Quantum Liquid Fund",
+      "sebi_category": "Liquid",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 0.24,
+      "ml_pred_fwd_vol_12m_pct": 1.09,
+      "ml_pred_fwd_maxdd_12m_pct": -0.68,
+      "conformal_p90_crash_bound_pct": -9.11,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "107745": {
+      "scheme_code": 107745,
+      "scheme_name": "Aditya Birla Sun Life ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 11.44,
+      "ml_pred_fwd_vol_12m_pct": 13.66,
+      "ml_pred_fwd_maxdd_12m_pct": -15.71,
+      "conformal_p90_crash_bound_pct": -24.13,
+      "rbsa_style": {
+        "large_pct": 86.2,
+        "mid_small_pct": 6.7,
+        "cash_arb_pct": 7.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.957
+      },
+      "hidden_mid_small_drift": false
+    },
+    "111549": {
+      "scheme_code": 111549,
+      "scheme_name": "Quantum ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.07,
+      "ml_pred_fwd_vol_12m_pct": 13.31,
+      "ml_pred_fwd_maxdd_12m_pct": -13.79,
+      "conformal_p90_crash_bound_pct": -22.22,
+      "rbsa_style": {
+        "large_pct": 82.1,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 17.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.894
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118424": {
+      "scheme_code": 118424,
+      "scheme_name": "BANDHAN Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.92,
+      "ml_pred_fwd_vol_12m_pct": 14.12,
+      "ml_pred_fwd_maxdd_12m_pct": -14.9,
+      "conformal_p90_crash_bound_pct": -23.33,
+      "rbsa_style": {
+        "large_pct": 86.1,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 13.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.94
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118474": {
+      "scheme_code": 118474,
+      "scheme_name": "BANDHAN Arbitrage Fund",
+      "sebi_category": "Arbitrage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.44,
+      "ml_pred_fwd_vol_12m_pct": 2.95,
+      "ml_pred_fwd_maxdd_12m_pct": -2.17,
+      "conformal_p90_crash_bound_pct": -10.6,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "118479": {
+      "scheme_code": 118479,
+      "scheme_name": "BANDHAN LARGE CAP FUND",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.78,
+      "ml_pred_fwd_vol_12m_pct": 14.49,
+      "ml_pred_fwd_maxdd_12m_pct": -17.42,
+      "conformal_p90_crash_bound_pct": -25.85,
+      "rbsa_style": {
+        "large_pct": 95.2,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 4.8,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.956
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118482": {
+      "scheme_code": 118482,
+      "scheme_name": "BANDHAN Nifty 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.9,
+      "ml_pred_fwd_vol_12m_pct": 15.46,
+      "ml_pred_fwd_maxdd_12m_pct": -18.09,
+      "conformal_p90_crash_bound_pct": -26.51,
+      "rbsa_style": {
+        "large_pct": 89.7,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 10.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.915
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118525": {
+      "scheme_code": 118525,
+      "scheme_name": "Franklin India Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 13.12,
+      "ml_pred_fwd_vol_12m_pct": 12.74,
+      "ml_pred_fwd_maxdd_12m_pct": -11.49,
+      "conformal_p90_crash_bound_pct": -19.92,
+      "rbsa_style": {
+        "large_pct": 0.4,
+        "mid_small_pct": 99.6,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.959
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118531": {
+      "scheme_code": 118531,
+      "scheme_name": "Franklin India Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.75,
+      "ml_pred_fwd_vol_12m_pct": 14.22,
+      "ml_pred_fwd_maxdd_12m_pct": -16.62,
+      "conformal_p90_crash_bound_pct": -25.05,
+      "rbsa_style": {
+        "large_pct": 88.2,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 11.8,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.917
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118533": {
+      "scheme_code": 118533,
+      "scheme_name": "Franklin India Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.71,
+      "ml_pred_fwd_vol_12m_pct": 13.0,
+      "ml_pred_fwd_maxdd_12m_pct": -11.64,
+      "conformal_p90_crash_bound_pct": -20.07,
+      "rbsa_style": {
+        "large_pct": 8.7,
+        "mid_small_pct": 91.3,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.97
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118535": {
+      "scheme_code": 118535,
+      "scheme_name": "Franklin India Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.45,
+      "ml_pred_fwd_vol_12m_pct": 13.76,
+      "ml_pred_fwd_maxdd_12m_pct": -16.04,
+      "conformal_p90_crash_bound_pct": -24.47,
+      "rbsa_style": {
+        "large_pct": 92.5,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 7.5,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.96
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118540": {
+      "scheme_code": 118540,
+      "scheme_name": "Franklin India ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.45,
+      "ml_pred_fwd_vol_12m_pct": 13.84,
+      "ml_pred_fwd_maxdd_12m_pct": -16.19,
+      "conformal_p90_crash_bound_pct": -24.62,
+      "rbsa_style": {
+        "large_pct": 91.8,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 8.2,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.953
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118577": {
+      "scheme_code": 118577,
+      "scheme_name": "Franklin India Liquid Fund",
+      "sebi_category": "Liquid",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 0.21,
+      "ml_pred_fwd_vol_12m_pct": 1.06,
+      "ml_pred_fwd_maxdd_12m_pct": -0.77,
+      "conformal_p90_crash_bound_pct": -9.2,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "118581": {
+      "scheme_code": 118581,
+      "scheme_name": "Franklin India NSE Nifty 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.87,
+      "ml_pred_fwd_vol_12m_pct": 15.44,
+      "ml_pred_fwd_maxdd_12m_pct": -18.07,
+      "conformal_p90_crash_bound_pct": -26.5,
+      "rbsa_style": {
+        "large_pct": 89.3,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 10.7,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.914
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118585": {
+      "scheme_code": 118585,
+      "scheme_name": "Nippon India Arbitrage Fund",
+      "sebi_category": "Arbitrage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.44,
+      "ml_pred_fwd_vol_12m_pct": 2.88,
+      "ml_pred_fwd_maxdd_12m_pct": -2.12,
+      "conformal_p90_crash_bound_pct": -10.55,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "118632": {
+      "scheme_code": 118632,
+      "scheme_name": "Nippon India Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.64,
+      "ml_pred_fwd_vol_12m_pct": 14.64,
+      "ml_pred_fwd_maxdd_12m_pct": -17.13,
+      "conformal_p90_crash_bound_pct": -25.56,
+      "rbsa_style": {
+        "large_pct": 92.4,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 7.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.959
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118668": {
+      "scheme_code": 118668,
+      "scheme_name": "Nippon India Growth Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.45,
+      "ml_pred_fwd_vol_12m_pct": 14.34,
+      "ml_pred_fwd_maxdd_12m_pct": -13.18,
+      "conformal_p90_crash_bound_pct": -21.61,
+      "rbsa_style": {
+        "large_pct": 0.8,
+        "mid_small_pct": 99.2,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.968
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118741": {
+      "scheme_code": 118741,
+      "scheme_name": "Nippon India Index Fund - Nifty 50 Plan",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.89,
+      "ml_pred_fwd_vol_12m_pct": 15.43,
+      "ml_pred_fwd_maxdd_12m_pct": -18.05,
+      "conformal_p90_crash_bound_pct": -26.48,
+      "rbsa_style": {
+        "large_pct": 89.6,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 10.4,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.915
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118778": {
+      "scheme_code": 118778,
+      "scheme_name": "Nippon India Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.53,
+      "ml_pred_fwd_vol_12m_pct": 12.24,
+      "ml_pred_fwd_maxdd_12m_pct": -11.22,
+      "conformal_p90_crash_bound_pct": -19.65,
+      "rbsa_style": {
+        "large_pct": 2.8,
+        "mid_small_pct": 97.2,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.976
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118866": {
+      "scheme_code": 118866,
+      "scheme_name": "Taurus ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.92,
+      "ml_pred_fwd_vol_12m_pct": 13.29,
+      "ml_pred_fwd_maxdd_12m_pct": -14.08,
+      "conformal_p90_crash_bound_pct": -22.51,
+      "rbsa_style": {
+        "large_pct": 78.9,
+        "mid_small_pct": 7.9,
+        "cash_arb_pct": 13.2,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.868
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118955": {
+      "scheme_code": 118955,
+      "scheme_name": "HDFC Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.13,
+      "ml_pred_fwd_vol_12m_pct": 13.35,
+      "ml_pred_fwd_maxdd_12m_pct": -13.82,
+      "conformal_p90_crash_bound_pct": -22.24,
+      "rbsa_style": {
+        "large_pct": 81.9,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 18.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.913
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118968": {
+      "scheme_code": 118968,
+      "scheme_name": "HDFC Balanced Advantage Fund",
+      "sebi_category": "Balanced Advantage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 8.53,
+      "ml_pred_fwd_vol_12m_pct": 11.08,
+      "ml_pred_fwd_maxdd_12m_pct": -10.69,
+      "conformal_p90_crash_bound_pct": -19.12,
+      "rbsa_style": {
+        "large_pct": 63.1,
+        "mid_small_pct": 1.4,
+        "cash_arb_pct": 35.5,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.958
+      },
+      "hidden_mid_small_drift": false
+    },
+    "118987": {
+      "scheme_code": 118987,
+      "scheme_name": "HDFC Corporate Bond Fund",
+      "sebi_category": "Corporate Bond",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.55,
+      "ml_pred_fwd_vol_12m_pct": 3.17,
+      "ml_pred_fwd_maxdd_12m_pct": -3.25,
+      "conformal_p90_crash_bound_pct": -11.67,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "118989": {
+      "scheme_code": 118989,
+      "scheme_name": "HDFC Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.74,
+      "ml_pred_fwd_vol_12m_pct": 11.3,
+      "ml_pred_fwd_maxdd_12m_pct": -9.95,
+      "conformal_p90_crash_bound_pct": -18.38,
+      "rbsa_style": {
+        "large_pct": 6.8,
+        "mid_small_pct": 86.8,
+        "cash_arb_pct": 6.4,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.956
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119018": {
+      "scheme_code": 119018,
+      "scheme_name": "HDFC Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.88,
+      "ml_pred_fwd_vol_12m_pct": 13.92,
+      "ml_pred_fwd_maxdd_12m_pct": -15.08,
+      "conformal_p90_crash_bound_pct": -23.51,
+      "rbsa_style": {
+        "large_pct": 90.1,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 9.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.93
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119065": {
+      "scheme_code": 119065,
+      "scheme_name": "HDFC BSE Sensex Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.33,
+      "ml_pred_fwd_vol_12m_pct": 15.38,
+      "ml_pred_fwd_maxdd_12m_pct": -16.04,
+      "conformal_p90_crash_bound_pct": -24.47,
+      "rbsa_style": {
+        "large_pct": 89.1,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 10.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.874
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119071": {
+      "scheme_code": 119071,
+      "scheme_name": "DSP Midcap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.05,
+      "ml_pred_fwd_vol_12m_pct": 13.44,
+      "ml_pred_fwd_maxdd_12m_pct": -11.51,
+      "conformal_p90_crash_bound_pct": -19.94,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.966
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119076": {
+      "scheme_code": 119076,
+      "scheme_name": "DSP Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.88,
+      "ml_pred_fwd_vol_12m_pct": 15.5,
+      "ml_pred_fwd_maxdd_12m_pct": -18.19,
+      "conformal_p90_crash_bound_pct": -26.62,
+      "rbsa_style": {
+        "large_pct": 67.1,
+        "mid_small_pct": 28.5,
+        "cash_arb_pct": 4.4,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.941
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119099": {
+      "scheme_code": 119099,
+      "scheme_name": "DSP Gilt Fund",
+      "sebi_category": "Gilt",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 3.85,
+      "ml_pred_fwd_vol_12m_pct": 3.49,
+      "ml_pred_fwd_maxdd_12m_pct": -3.1,
+      "conformal_p90_crash_bound_pct": -11.52,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "119116": {
+      "scheme_code": 119116,
+      "scheme_name": "HDFC Gilt Fund",
+      "sebi_category": "Gilt",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 2.74,
+      "ml_pred_fwd_vol_12m_pct": 3.2,
+      "ml_pred_fwd_maxdd_12m_pct": -3.18,
+      "conformal_p90_crash_bound_pct": -11.61,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "119132": {
+      "scheme_code": 119132,
+      "scheme_name": "HDFC Gold ETF Fund of Fund",
+      "sebi_category": "Gold",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 17.15,
+      "ml_pred_fwd_vol_12m_pct": 16.41,
+      "ml_pred_fwd_maxdd_12m_pct": -13.52,
+      "conformal_p90_crash_bound_pct": -21.95,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 100.0,
+        "r2_style_fit": 0.984
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119160": {
+      "scheme_code": 119160,
+      "scheme_name": "Tata Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.82,
+      "ml_pred_fwd_vol_12m_pct": 13.66,
+      "ml_pred_fwd_maxdd_12m_pct": -14.82,
+      "conformal_p90_crash_bound_pct": -23.25,
+      "rbsa_style": {
+        "large_pct": 92.9,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 7.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.954
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119178": {
+      "scheme_code": 119178,
+      "scheme_name": "Tata Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.11,
+      "ml_pred_fwd_vol_12m_pct": 12.5,
+      "ml_pred_fwd_maxdd_12m_pct": -11.36,
+      "conformal_p90_crash_bound_pct": -19.79,
+      "rbsa_style": {
+        "large_pct": 3.3,
+        "mid_small_pct": 94.2,
+        "cash_arb_pct": 2.4,
+        "gold_pct": 0.1,
+        "r2_style_fit": 0.963
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119212": {
+      "scheme_code": 119212,
+      "scheme_name": "DSP Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.14,
+      "ml_pred_fwd_vol_12m_pct": 12.03,
+      "ml_pred_fwd_maxdd_12m_pct": -11.74,
+      "conformal_p90_crash_bound_pct": -20.17,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.934
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119250": {
+      "scheme_code": 119250,
+      "scheme_name": "DSP Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.45,
+      "ml_pred_fwd_vol_12m_pct": 15.03,
+      "ml_pred_fwd_maxdd_12m_pct": -17.43,
+      "conformal_p90_crash_bound_pct": -25.85,
+      "rbsa_style": {
+        "large_pct": 83.3,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 16.7,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.907
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119277": {
+      "scheme_code": 119277,
+      "scheme_name": "DSP World Gold Mining Overseas Equity Omni FoF",
+      "sebi_category": "Gold",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 36.39,
+      "ml_pred_fwd_vol_12m_pct": 28.48,
+      "ml_pred_fwd_maxdd_12m_pct": -24.77,
+      "conformal_p90_crash_bound_pct": -33.2,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 15.8,
+        "cash_arb_pct": 2.7,
+        "gold_pct": 81.5,
+        "r2_style_fit": 0.288
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119354": {
+      "scheme_code": 119354,
+      "scheme_name": "Baroda BNP Paribas Multi Cap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.72,
+      "ml_pred_fwd_vol_12m_pct": 13.06,
+      "ml_pred_fwd_maxdd_12m_pct": -13.61,
+      "conformal_p90_crash_bound_pct": -22.04,
+      "rbsa_style": {
+        "large_pct": 36.1,
+        "mid_small_pct": 62.0,
+        "cash_arb_pct": 1.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.948
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119526": {
+      "scheme_code": 119526,
+      "scheme_name": "ADITYA BIRLA SUN LIFE ARBITRAGE FUND",
+      "sebi_category": "Arbitrage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.46,
+      "ml_pred_fwd_vol_12m_pct": 2.96,
+      "ml_pred_fwd_maxdd_12m_pct": -2.18,
+      "conformal_p90_crash_bound_pct": -10.61,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "119528": {
+      "scheme_code": 119528,
+      "scheme_name": "Aditya Birla Sun Life Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.6,
+      "ml_pred_fwd_vol_12m_pct": 14.4,
+      "ml_pred_fwd_maxdd_12m_pct": -16.34,
+      "conformal_p90_crash_bound_pct": -24.76,
+      "rbsa_style": {
+        "large_pct": 89.0,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 11.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.953
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119544": {
+      "scheme_code": 119544,
+      "scheme_name": "Aditya Birla Sun Life ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.46,
+      "ml_pred_fwd_vol_12m_pct": 13.67,
+      "ml_pred_fwd_maxdd_12m_pct": -15.74,
+      "conformal_p90_crash_bound_pct": -24.16,
+      "rbsa_style": {
+        "large_pct": 86.4,
+        "mid_small_pct": 6.5,
+        "cash_arb_pct": 7.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.957
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119556": {
+      "scheme_code": 119556,
+      "scheme_name": "Aditya Birla Sun Life Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.93,
+      "ml_pred_fwd_vol_12m_pct": 13.09,
+      "ml_pred_fwd_maxdd_12m_pct": -11.64,
+      "conformal_p90_crash_bound_pct": -20.07,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.953
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119581": {
+      "scheme_code": 119581,
+      "scheme_name": "Sundaram Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.42,
+      "ml_pred_fwd_vol_12m_pct": 12.59,
+      "ml_pred_fwd_maxdd_12m_pct": -11.03,
+      "conformal_p90_crash_bound_pct": -19.46,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.976
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119598": {
+      "scheme_code": 119598,
+      "scheme_name": "SBI Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.86,
+      "ml_pred_fwd_vol_12m_pct": 15.71,
+      "ml_pred_fwd_maxdd_12m_pct": -18.36,
+      "conformal_p90_crash_bound_pct": -26.79,
+      "rbsa_style": {
+        "large_pct": 89.4,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 9.8,
+        "gold_pct": 0.8,
+        "r2_style_fit": 0.942
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119620": {
+      "scheme_code": 119620,
+      "scheme_name": "Aditya Birla Sun Life Midcap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.75,
+      "ml_pred_fwd_vol_12m_pct": 13.27,
+      "ml_pred_fwd_maxdd_12m_pct": -11.88,
+      "conformal_p90_crash_bound_pct": -20.31,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 99.8,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.2,
+        "r2_style_fit": 0.961
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119646": {
+      "scheme_code": 119646,
+      "scheme_name": "Aditya Birla Sun Life MNC Fund",
+      "sebi_category": "Sectoral/Thematic",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.93,
+      "ml_pred_fwd_vol_12m_pct": 11.6,
+      "ml_pred_fwd_maxdd_12m_pct": -10.46,
+      "conformal_p90_crash_bound_pct": -18.88,
+      "rbsa_style": {
+        "large_pct": 18.0,
+        "mid_small_pct": 62.4,
+        "cash_arb_pct": 19.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.858
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119648": {
+      "scheme_code": 119648,
+      "scheme_name": "Aditya Birla Sun Life Nifty 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.89,
+      "ml_pred_fwd_vol_12m_pct": 15.44,
+      "ml_pred_fwd_maxdd_12m_pct": -18.06,
+      "conformal_p90_crash_bound_pct": -26.49,
+      "rbsa_style": {
+        "large_pct": 89.6,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 10.4,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.915
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119707": {
+      "scheme_code": 119707,
+      "scheme_name": "SBI GILT FUND",
+      "sebi_category": "Gilt",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.84,
+      "ml_pred_fwd_vol_12m_pct": 2.72,
+      "ml_pred_fwd_maxdd_12m_pct": -2.52,
+      "conformal_p90_crash_bound_pct": -10.95,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "119716": {
+      "scheme_code": 119716,
+      "scheme_name": "SBI MIDCAP FUND",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.48,
+      "ml_pred_fwd_vol_12m_pct": 12.57,
+      "ml_pred_fwd_maxdd_12m_pct": -12.5,
+      "conformal_p90_crash_bound_pct": -20.93,
+      "rbsa_style": {
+        "large_pct": 7.7,
+        "mid_small_pct": 81.0,
+        "cash_arb_pct": 11.2,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.919
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119718": {
+      "scheme_code": 119718,
+      "scheme_name": "SBI FLEXICAP FUND",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.21,
+      "ml_pred_fwd_vol_12m_pct": 12.98,
+      "ml_pred_fwd_maxdd_12m_pct": -13.43,
+      "conformal_p90_crash_bound_pct": -21.86,
+      "rbsa_style": {
+        "large_pct": 78.6,
+        "mid_small_pct": 4.9,
+        "cash_arb_pct": 15.2,
+        "gold_pct": 1.3,
+        "r2_style_fit": 0.922
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119723": {
+      "scheme_code": 119723,
+      "scheme_name": "SBI ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.9,
+      "ml_pred_fwd_vol_12m_pct": 13.28,
+      "ml_pred_fwd_maxdd_12m_pct": -14.1,
+      "conformal_p90_crash_bound_pct": -22.53,
+      "rbsa_style": {
+        "large_pct": 82.8,
+        "mid_small_pct": 5.9,
+        "cash_arb_pct": 11.4,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.957
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119773": {
+      "scheme_code": 119773,
+      "scheme_name": "Kotak ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.86,
+      "ml_pred_fwd_vol_12m_pct": 13.77,
+      "ml_pred_fwd_maxdd_12m_pct": -15.1,
+      "conformal_p90_crash_bound_pct": -23.53,
+      "rbsa_style": {
+        "large_pct": 81.4,
+        "mid_small_pct": 15.2,
+        "cash_arb_pct": 3.5,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.96
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119781": {
+      "scheme_code": 119781,
+      "scheme_name": "Kotak Gold Fund",
+      "sebi_category": "Gold",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 18.07,
+      "ml_pred_fwd_vol_12m_pct": 16.93,
+      "ml_pred_fwd_maxdd_12m_pct": -13.85,
+      "conformal_p90_crash_bound_pct": -22.28,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 100.0,
+        "r2_style_fit": 0.991
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119783": {
+      "scheme_code": 119783,
+      "scheme_name": "SBI HEALTHCARE OPPORTUNITIES FUND",
+      "sebi_category": "Sectoral/Thematic",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.97,
+      "ml_pred_fwd_vol_12m_pct": 13.26,
+      "ml_pred_fwd_maxdd_12m_pct": -13.22,
+      "conformal_p90_crash_bound_pct": -21.65,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 68.8,
+        "cash_arb_pct": 31.2,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.564
+      },
+      "hidden_mid_small_drift": false
+    },
+    "119861": {
+      "scheme_code": 119861,
+      "scheme_name": "Tata Liquid Fund",
+      "sebi_category": "Liquid",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 0.22,
+      "ml_pred_fwd_vol_12m_pct": 1.05,
+      "ml_pred_fwd_maxdd_12m_pct": -0.67,
+      "conformal_p90_crash_bound_pct": -9.1,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "120152": {
+      "scheme_code": 120152,
+      "scheme_name": "Kotak Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.57,
+      "ml_pred_fwd_vol_12m_pct": 14.18,
+      "ml_pred_fwd_maxdd_12m_pct": -16.34,
+      "conformal_p90_crash_bound_pct": -24.76,
+      "rbsa_style": {
+        "large_pct": 91.1,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 8.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.965
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120164": {
+      "scheme_code": 120164,
+      "scheme_name": "Kotak Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.13,
+      "ml_pred_fwd_vol_12m_pct": 11.9,
+      "ml_pred_fwd_maxdd_12m_pct": -11.43,
+      "conformal_p90_crash_bound_pct": -19.85,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 96.0,
+        "cash_arb_pct": 4.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.943
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120197": {
+      "scheme_code": 120197,
+      "scheme_name": "ICICI Prudential Liquid Fund -",
+      "sebi_category": "Liquid",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 0.23,
+      "ml_pred_fwd_vol_12m_pct": 1.05,
+      "ml_pred_fwd_maxdd_12m_pct": -0.68,
+      "conformal_p90_crash_bound_pct": -9.1,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "120377": {
+      "scheme_code": 120377,
+      "scheme_name": "ICICI Prudential Balanced Advantage Fund",
+      "sebi_category": "Balanced Advantage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 8.09,
+      "ml_pred_fwd_vol_12m_pct": 10.45,
+      "ml_pred_fwd_maxdd_12m_pct": -9.53,
+      "conformal_p90_crash_bound_pct": -17.96,
+      "rbsa_style": {
+        "large_pct": 52.7,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 46.4,
+        "gold_pct": 0.9,
+        "r2_style_fit": 0.901
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120505": {
+      "scheme_code": 120505,
+      "scheme_name": "Axis Midcap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.37,
+      "ml_pred_fwd_vol_12m_pct": 12.56,
+      "ml_pred_fwd_maxdd_12m_pct": -11.29,
+      "conformal_p90_crash_bound_pct": -19.72,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 97.5,
+        "cash_arb_pct": 2.5,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.965
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120564": {
+      "scheme_code": 120564,
+      "scheme_name": "Aditya Birla Sun Life Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.71,
+      "ml_pred_fwd_vol_12m_pct": 12.84,
+      "ml_pred_fwd_maxdd_12m_pct": -12.72,
+      "conformal_p90_crash_bound_pct": -21.15,
+      "rbsa_style": {
+        "large_pct": 76.5,
+        "mid_small_pct": 14.2,
+        "cash_arb_pct": 9.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.958
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120586": {
+      "scheme_code": 120586,
+      "scheme_name": "ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund)",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.29,
+      "ml_pred_fwd_vol_12m_pct": 14.05,
+      "ml_pred_fwd_maxdd_12m_pct": -16.41,
+      "conformal_p90_crash_bound_pct": -24.84,
+      "rbsa_style": {
+        "large_pct": 86.2,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 13.8,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.941
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120587": {
+      "scheme_code": 120587,
+      "scheme_name": "ICICI Prudential FMCG Fund",
+      "sebi_category": "Sectoral/Thematic",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.51,
+      "ml_pred_fwd_vol_12m_pct": 16.52,
+      "ml_pred_fwd_maxdd_12m_pct": -16.05,
+      "conformal_p90_crash_bound_pct": -24.47,
+      "rbsa_style": {
+        "large_pct": 57.8,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 42.2,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.385
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120656": {
+      "scheme_code": 120656,
+      "scheme_name": "UTI - Large Cap Fund",
+      "sebi_category": "Large Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.55,
+      "ml_pred_fwd_vol_12m_pct": 14.44,
+      "ml_pred_fwd_maxdd_12m_pct": -16.45,
+      "conformal_p90_crash_bound_pct": -24.87,
+      "rbsa_style": {
+        "large_pct": 87.4,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 12.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.932
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120662": {
+      "scheme_code": 120662,
+      "scheme_name": "UTI - Flexi Cap Fund.",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.52,
+      "ml_pred_fwd_vol_12m_pct": 13.33,
+      "ml_pred_fwd_maxdd_12m_pct": -15.11,
+      "conformal_p90_crash_bound_pct": -23.54,
+      "rbsa_style": {
+        "large_pct": 60.2,
+        "mid_small_pct": 29.9,
+        "cash_arb_pct": 9.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.882
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120684": {
+      "scheme_code": 120684,
+      "scheme_name": "ICICI Prudential Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.11,
+      "ml_pred_fwd_vol_12m_pct": 13.96,
+      "ml_pred_fwd_maxdd_12m_pct": -13.33,
+      "conformal_p90_crash_bound_pct": -21.75,
+      "rbsa_style": {
+        "large_pct": 45.8,
+        "mid_small_pct": 54.2,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.897
+      },
+      "hidden_mid_small_drift": true
+    },
+    "120692": {
+      "scheme_code": 120692,
+      "scheme_name": "ICICI Prudential Corporate Bond Fund",
+      "sebi_category": "Corporate Bond",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.35,
+      "ml_pred_fwd_vol_12m_pct": 3.32,
+      "ml_pred_fwd_maxdd_12m_pct": -3.53,
+      "conformal_p90_crash_bound_pct": -11.96,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "120715": {
+      "scheme_code": 120715,
+      "scheme_name": "UTI ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.57,
+      "ml_pred_fwd_vol_12m_pct": 14.52,
+      "ml_pred_fwd_maxdd_12m_pct": -16.48,
+      "conformal_p90_crash_bound_pct": -24.91,
+      "rbsa_style": {
+        "large_pct": 90.7,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 9.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.947
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120716": {
+      "scheme_code": 120716,
+      "scheme_name": "UTI Nifty 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.9,
+      "ml_pred_fwd_vol_12m_pct": 15.44,
+      "ml_pred_fwd_maxdd_12m_pct": -18.07,
+      "conformal_p90_crash_bound_pct": -26.5,
+      "rbsa_style": {
+        "large_pct": 89.7,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 10.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.915
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120726": {
+      "scheme_code": 120726,
+      "scheme_name": "UTI - Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.99,
+      "ml_pred_fwd_vol_12m_pct": 12.26,
+      "ml_pred_fwd_maxdd_12m_pct": -10.85,
+      "conformal_p90_crash_bound_pct": -19.27,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.98
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120754": {
+      "scheme_code": 120754,
+      "scheme_name": "ICICI Prudential Short Term Fund",
+      "sebi_category": "Short Duration",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.19,
+      "ml_pred_fwd_vol_12m_pct": 3.02,
+      "ml_pred_fwd_maxdd_12m_pct": -3.22,
+      "conformal_p90_crash_bound_pct": -11.64,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "120784": {
+      "scheme_code": 120784,
+      "scheme_name": "UTI - Unit Linked Insurance Plan",
+      "sebi_category": "Balanced Advantage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 5.44,
+      "ml_pred_fwd_vol_12m_pct": 6.83,
+      "ml_pred_fwd_maxdd_12m_pct": -7.39,
+      "conformal_p90_crash_bound_pct": -15.82,
+      "rbsa_style": {
+        "large_pct": 26.6,
+        "mid_small_pct": 12.8,
+        "cash_arb_pct": 60.1,
+        "gold_pct": 0.6,
+        "r2_style_fit": 0.845
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120823": {
+      "scheme_code": 120823,
+      "scheme_name": "Quant Multi Cap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.49,
+      "ml_pred_fwd_vol_12m_pct": 13.04,
+      "ml_pred_fwd_maxdd_12m_pct": -11.86,
+      "conformal_p90_crash_bound_pct": -20.29,
+      "rbsa_style": {
+        "large_pct": 25.8,
+        "mid_small_pct": 74.2,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.879
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120828": {
+      "scheme_code": 120828,
+      "scheme_name": "Quant Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.79,
+      "ml_pred_fwd_vol_12m_pct": 12.57,
+      "ml_pred_fwd_maxdd_12m_pct": -12.07,
+      "conformal_p90_crash_bound_pct": -20.5,
+      "rbsa_style": {
+        "large_pct": 9.1,
+        "mid_small_pct": 90.6,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.3,
+        "r2_style_fit": 0.911
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120833": {
+      "scheme_code": 120833,
+      "scheme_name": "Quant Infrastructure Fund",
+      "sebi_category": "Sectoral/Thematic",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 15.8,
+      "ml_pred_fwd_vol_12m_pct": 14.64,
+      "ml_pred_fwd_maxdd_12m_pct": -13.96,
+      "conformal_p90_crash_bound_pct": -22.39,
+      "rbsa_style": {
+        "large_pct": 40.4,
+        "mid_small_pct": 59.6,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.809
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120841": {
+      "scheme_code": 120841,
+      "scheme_name": "Quant Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.32,
+      "ml_pred_fwd_vol_12m_pct": 12.13,
+      "ml_pred_fwd_maxdd_12m_pct": -13.89,
+      "conformal_p90_crash_bound_pct": -22.32,
+      "rbsa_style": {
+        "large_pct": 29.1,
+        "mid_small_pct": 66.8,
+        "cash_arb_pct": 4.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.82
+      },
+      "hidden_mid_small_drift": false
+    },
+    "120843": {
+      "scheme_code": 120843,
+      "scheme_name": "Quant Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 13.33,
+      "ml_pred_fwd_vol_12m_pct": 13.81,
+      "ml_pred_fwd_maxdd_12m_pct": -13.12,
+      "conformal_p90_crash_bound_pct": -21.55,
+      "rbsa_style": {
+        "large_pct": 55.4,
+        "mid_small_pct": 44.6,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.831
+      },
+      "hidden_mid_small_drift": true
+    },
+    "120847": {
+      "scheme_code": 120847,
+      "scheme_name": "Quant ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.44,
+      "ml_pred_fwd_vol_12m_pct": 14.27,
+      "ml_pred_fwd_maxdd_12m_pct": -13.34,
+      "conformal_p90_crash_bound_pct": -21.77,
+      "rbsa_style": {
+        "large_pct": 56.6,
+        "mid_small_pct": 43.4,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.843
+      },
+      "hidden_mid_small_drift": true
+    },
+    "122639": {
+      "scheme_code": 122639,
+      "scheme_name": "Parag Parikh Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 8.4,
+      "ml_pred_fwd_vol_12m_pct": 11.42,
+      "ml_pred_fwd_maxdd_12m_pct": -11.19,
+      "conformal_p90_crash_bound_pct": -19.61,
+      "rbsa_style": {
+        "large_pct": 57.3,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 42.7,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.758
+      },
+      "hidden_mid_small_drift": false
+    },
+    "125497": {
+      "scheme_code": 125497,
+      "scheme_name": "SBI SMALL CAP FUND",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.18,
+      "ml_pred_fwd_vol_12m_pct": 10.77,
+      "ml_pred_fwd_maxdd_12m_pct": -9.28,
+      "conformal_p90_crash_bound_pct": -17.71,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 85.5,
+        "cash_arb_pct": 14.5,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.916
+      },
+      "hidden_mid_small_drift": false
+    },
+    "126393": {
+      "scheme_code": 126393,
+      "scheme_name": "DSP Dynamic Asset Allocation Fund",
+      "sebi_category": "Balanced Advantage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 6.58,
+      "ml_pred_fwd_vol_12m_pct": 9.2,
+      "ml_pred_fwd_maxdd_12m_pct": -8.57,
+      "conformal_p90_crash_bound_pct": -17.0,
+      "rbsa_style": {
+        "large_pct": 39.7,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 60.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.858
+      },
+      "hidden_mid_small_drift": false
+    },
+    "129046": {
+      "scheme_code": 129046,
+      "scheme_name": "Motilal Oswal Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 13.74,
+      "ml_pred_fwd_vol_12m_pct": 13.93,
+      "ml_pred_fwd_maxdd_12m_pct": -12.92,
+      "conformal_p90_crash_bound_pct": -21.35,
+      "rbsa_style": {
+        "large_pct": 7.7,
+        "mid_small_pct": 90.7,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 1.5,
+        "r2_style_fit": 0.785
+      },
+      "hidden_mid_small_drift": true
+    },
+    "129048": {
+      "scheme_code": 129048,
+      "scheme_name": "Motilal Oswal Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 13.74,
+      "ml_pred_fwd_vol_12m_pct": 13.91,
+      "ml_pred_fwd_maxdd_12m_pct": -12.89,
+      "conformal_p90_crash_bound_pct": -21.31,
+      "rbsa_style": {
+        "large_pct": 7.8,
+        "mid_small_pct": 90.7,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 1.5,
+        "r2_style_fit": 0.785
+      },
+      "hidden_mid_small_drift": true
+    },
+    "130503": {
+      "scheme_code": 130503,
+      "scheme_name": "HDFC Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.54,
+      "ml_pred_fwd_vol_12m_pct": 11.23,
+      "ml_pred_fwd_maxdd_12m_pct": -10.66,
+      "conformal_p90_crash_bound_pct": -19.09,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 95.1,
+        "cash_arb_pct": 4.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.934
+      },
+      "hidden_mid_small_drift": false
+    },
+    "133385": {
+      "scheme_code": 133385,
+      "scheme_name": "Motilal Oswal ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 14.4,
+      "ml_pred_fwd_vol_12m_pct": 13.73,
+      "ml_pred_fwd_maxdd_12m_pct": -12.38,
+      "conformal_p90_crash_bound_pct": -20.81,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.798
+      },
+      "hidden_mid_small_drift": true
+    },
+    "133386": {
+      "scheme_code": 133386,
+      "scheme_name": "Motilal Oswal ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.4,
+      "ml_pred_fwd_vol_12m_pct": 13.9,
+      "ml_pred_fwd_maxdd_12m_pct": -12.42,
+      "conformal_p90_crash_bound_pct": -20.85,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.798
+      },
+      "hidden_mid_small_drift": true
+    },
+    "135601": {
+      "scheme_code": 135601,
+      "scheme_name": "PGIM India ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.38,
+      "ml_pred_fwd_vol_12m_pct": 13.96,
+      "ml_pred_fwd_maxdd_12m_pct": -16.16,
+      "conformal_p90_crash_bound_pct": -24.59,
+      "rbsa_style": {
+        "large_pct": 66.4,
+        "mid_small_pct": 26.0,
+        "cash_arb_pct": 7.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.942
+      },
+      "hidden_mid_small_drift": false
+    },
+    "135916": {
+      "scheme_code": 135916,
+      "scheme_name": "BANDHAN Corporate Bond Fund",
+      "sebi_category": "Corporate Bond",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.15,
+      "ml_pred_fwd_vol_12m_pct": 1.7,
+      "ml_pred_fwd_maxdd_12m_pct": -1.99,
+      "conformal_p90_crash_bound_pct": -10.41,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "139872": {
+      "scheme_code": 139872,
+      "scheme_name": "Motilal Oswal Balanced Advantage Fund",
+      "sebi_category": "Balanced Advantage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 8.32,
+      "ml_pred_fwd_vol_12m_pct": 10.5,
+      "ml_pred_fwd_maxdd_12m_pct": -9.21,
+      "conformal_p90_crash_bound_pct": -17.64,
+      "rbsa_style": {
+        "large_pct": 10.2,
+        "mid_small_pct": 58.6,
+        "cash_arb_pct": 31.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.633
+      },
+      "hidden_mid_small_drift": true
+    },
+    "140196": {
+      "scheme_code": 140196,
+      "scheme_name": "Edelweiss Liquid Fund",
+      "sebi_category": "Liquid",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 0.18,
+      "ml_pred_fwd_vol_12m_pct": 1.01,
+      "ml_pred_fwd_maxdd_12m_pct": -0.74,
+      "conformal_p90_crash_bound_pct": -9.17,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "140228": {
+      "scheme_code": 140228,
+      "scheme_name": "Edelweiss Mid Cap Fund",
+      "sebi_category": "Mid Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.86,
+      "ml_pred_fwd_vol_12m_pct": 12.08,
+      "ml_pred_fwd_maxdd_12m_pct": -11.05,
+      "conformal_p90_crash_bound_pct": -19.48,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.971
+      },
+      "hidden_mid_small_drift": false
+    },
+    "140353": {
+      "scheme_code": 140353,
+      "scheme_name": "Edelweiss Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.33,
+      "ml_pred_fwd_vol_12m_pct": 13.26,
+      "ml_pred_fwd_maxdd_12m_pct": -15.49,
+      "conformal_p90_crash_bound_pct": -23.92,
+      "rbsa_style": {
+        "large_pct": 76.8,
+        "mid_small_pct": 20.2,
+        "cash_arb_pct": 2.6,
+        "gold_pct": 0.3,
+        "r2_style_fit": 0.969
+      },
+      "hidden_mid_small_drift": false
+    },
+    "140355": {
+      "scheme_code": 140355,
+      "scheme_name": "Edelweiss Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 11.33,
+      "ml_pred_fwd_vol_12m_pct": 13.24,
+      "ml_pred_fwd_maxdd_12m_pct": -15.44,
+      "conformal_p90_crash_bound_pct": -23.87,
+      "rbsa_style": {
+        "large_pct": 76.9,
+        "mid_small_pct": 20.2,
+        "cash_arb_pct": 2.7,
+        "gold_pct": 0.3,
+        "r2_style_fit": 0.969
+      },
+      "hidden_mid_small_drift": false
+    },
+    "141070": {
+      "scheme_code": 141070,
+      "scheme_name": "Quantum ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 11.08,
+      "ml_pred_fwd_vol_12m_pct": 13.82,
+      "ml_pred_fwd_maxdd_12m_pct": -14.32,
+      "conformal_p90_crash_bound_pct": -22.74,
+      "rbsa_style": {
+        "large_pct": 82.1,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 17.9,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.894
+      },
+      "hidden_mid_small_drift": false
+    },
+    "142283": {
+      "scheme_code": 142283,
+      "scheme_name": "DSP Arbitrage fund",
+      "sebi_category": "Arbitrage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.49,
+      "ml_pred_fwd_vol_12m_pct": 3.0,
+      "ml_pred_fwd_maxdd_12m_pct": -2.22,
+      "conformal_p90_crash_bound_pct": -10.65,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "142388": {
+      "scheme_code": 142388,
+      "scheme_name": "Edelweiss Recently Listed IPO Fund",
+      "sebi_category": "Sectoral/Thematic",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.05,
+      "ml_pred_fwd_vol_12m_pct": 14.27,
+      "ml_pred_fwd_maxdd_12m_pct": -13.33,
+      "conformal_p90_crash_bound_pct": -21.75,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.816
+      },
+      "hidden_mid_small_drift": false
+    },
+    "143241": {
+      "scheme_code": 143241,
+      "scheme_name": "Union Corporate Bond Fund",
+      "sebi_category": "Corporate Bond",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.43,
+      "ml_pred_fwd_vol_12m_pct": 2.76,
+      "ml_pred_fwd_maxdd_12m_pct": -2.82,
+      "conformal_p90_crash_bound_pct": -11.25,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "143269": {
+      "scheme_code": 143269,
+      "scheme_name": "Parag Parikh Liquid Fund",
+      "sebi_category": "Liquid",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 0.24,
+      "ml_pred_fwd_vol_12m_pct": 1.1,
+      "ml_pred_fwd_maxdd_12m_pct": -0.82,
+      "conformal_p90_crash_bound_pct": -9.25,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "144546": {
+      "scheme_code": 144546,
+      "scheme_name": "Tata Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.86,
+      "ml_pred_fwd_vol_12m_pct": 12.71,
+      "ml_pred_fwd_maxdd_12m_pct": -12.68,
+      "conformal_p90_crash_bound_pct": -21.11,
+      "rbsa_style": {
+        "large_pct": 80.9,
+        "mid_small_pct": 6.3,
+        "cash_arb_pct": 12.8,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.942
+      },
+      "hidden_mid_small_drift": false
+    },
+    "144646": {
+      "scheme_code": 144646,
+      "scheme_name": "DSP Corporate Bond Fund",
+      "sebi_category": "Corporate Bond",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 0.52,
+      "ml_pred_fwd_vol_12m_pct": 1.42,
+      "ml_pred_fwd_maxdd_12m_pct": -1.25,
+      "conformal_p90_crash_bound_pct": -9.67,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "145206": {
+      "scheme_code": 145206,
+      "scheme_name": "Tata Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.49,
+      "ml_pred_fwd_vol_12m_pct": 13.69,
+      "ml_pred_fwd_maxdd_12m_pct": -12.44,
+      "conformal_p90_crash_bound_pct": -20.87,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.91
+      },
+      "hidden_mid_small_drift": false
+    },
+    "146010": {
+      "scheme_code": 146010,
+      "scheme_name": "Tata Balanced Advantage Fund",
+      "sebi_category": "Balanced Advantage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 7.87,
+      "ml_pred_fwd_vol_12m_pct": 10.16,
+      "ml_pred_fwd_maxdd_12m_pct": -8.06,
+      "conformal_p90_crash_bound_pct": -16.49,
+      "rbsa_style": {
+        "large_pct": 54.2,
+        "mid_small_pct": 0.1,
+        "cash_arb_pct": 45.7,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.921
+      },
+      "hidden_mid_small_drift": false
+    },
+    "146196": {
+      "scheme_code": 146196,
+      "scheme_name": "Edelweiss Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.58,
+      "ml_pred_fwd_vol_12m_pct": 12.85,
+      "ml_pred_fwd_maxdd_12m_pct": -11.11,
+      "conformal_p90_crash_bound_pct": -19.53,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 99.3,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.7,
+        "r2_style_fit": 0.956
+      },
+      "hidden_mid_small_drift": false
+    },
+    "146381": {
+      "scheme_code": 146381,
+      "scheme_name": "DSP Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.11,
+      "ml_pred_fwd_vol_12m_pct": 13.95,
+      "ml_pred_fwd_maxdd_12m_pct": -13.32,
+      "conformal_p90_crash_bound_pct": -21.74,
+      "rbsa_style": {
+        "large_pct": 45.8,
+        "mid_small_pct": 54.2,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.897
+      },
+      "hidden_mid_small_drift": true
+    },
+    "147183": {
+      "scheme_code": 147183,
+      "scheme_name": "ITI Multi Cap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.15,
+      "ml_pred_fwd_vol_12m_pct": 13.07,
+      "ml_pred_fwd_maxdd_12m_pct": -12.75,
+      "conformal_p90_crash_bound_pct": -21.18,
+      "rbsa_style": {
+        "large_pct": 30.8,
+        "mid_small_pct": 69.1,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.1,
+        "r2_style_fit": 0.947
+      },
+      "hidden_mid_small_drift": false
+    },
+    "147481": {
+      "scheme_code": 147481,
+      "scheme_name": "Parag Parikh ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 9.7,
+      "ml_pred_fwd_vol_12m_pct": 11.94,
+      "ml_pred_fwd_maxdd_12m_pct": -11.94,
+      "conformal_p90_crash_bound_pct": -20.37,
+      "rbsa_style": {
+        "large_pct": 72.0,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 28.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.821
+      },
+      "hidden_mid_small_drift": false
+    },
+    "147622": {
+      "scheme_code": 147622,
+      "scheme_name": "Motilal Oswal Nifty Midcap 150 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.72,
+      "ml_pred_fwd_vol_12m_pct": 13.22,
+      "ml_pred_fwd_maxdd_12m_pct": -11.89,
+      "conformal_p90_crash_bound_pct": -20.32,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.971
+      },
+      "hidden_mid_small_drift": false
+    },
+    "147946": {
+      "scheme_code": 147946,
+      "scheme_name": "BANDHAN Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.35,
+      "ml_pred_fwd_vol_12m_pct": 12.96,
+      "ml_pred_fwd_maxdd_12m_pct": -11.95,
+      "conformal_p90_crash_bound_pct": -20.38,
+      "rbsa_style": {
+        "large_pct": 0.8,
+        "mid_small_pct": 99.2,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.957
+      },
+      "hidden_mid_small_drift": false
+    },
+    "148053": {
+      "scheme_code": 148053,
+      "scheme_name": "Tata Multi Asset Allocation Fund",
+      "sebi_category": "Multi Asset",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 8.19,
+      "ml_pred_fwd_vol_12m_pct": 9.32,
+      "ml_pred_fwd_maxdd_12m_pct": -8.42,
+      "conformal_p90_crash_bound_pct": -16.84,
+      "rbsa_style": {
+        "large_pct": 43.6,
+        "mid_small_pct": 14.0,
+        "cash_arb_pct": 33.3,
+        "gold_pct": 9.0,
+        "r2_style_fit": 0.907
+      },
+      "hidden_mid_small_drift": false
+    },
+    "148745": {
+      "scheme_code": 148745,
+      "scheme_name": "Kotak Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.11,
+      "ml_pred_fwd_vol_12m_pct": 13.97,
+      "ml_pred_fwd_maxdd_12m_pct": -13.34,
+      "conformal_p90_crash_bound_pct": -21.77,
+      "rbsa_style": {
+        "large_pct": 45.7,
+        "mid_small_pct": 54.3,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.897
+      },
+      "hidden_mid_small_drift": true
+    },
+    "148921": {
+      "scheme_code": 148921,
+      "scheme_name": "Aditya Birla Sun Life Multi-Cap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.15,
+      "ml_pred_fwd_vol_12m_pct": 12.91,
+      "ml_pred_fwd_maxdd_12m_pct": -12.4,
+      "conformal_p90_crash_bound_pct": -20.83,
+      "rbsa_style": {
+        "large_pct": 37.0,
+        "mid_small_pct": 62.0,
+        "cash_arb_pct": 0.6,
+        "gold_pct": 0.4,
+        "r2_style_fit": 0.956
+      },
+      "hidden_mid_small_drift": false
+    },
+    "148945": {
+      "scheme_code": 148945,
+      "scheme_name": "SBI Nifty Next 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.13,
+      "ml_pred_fwd_vol_12m_pct": 13.97,
+      "ml_pred_fwd_maxdd_12m_pct": -13.34,
+      "conformal_p90_crash_bound_pct": -21.76,
+      "rbsa_style": {
+        "large_pct": 45.7,
+        "mid_small_pct": 54.3,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.897
+      },
+      "hidden_mid_small_drift": true
+    },
+    "149303": {
+      "scheme_code": 149303,
+      "scheme_name": "BANDHAN MULTI CAP FUND",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.88,
+      "ml_pred_fwd_vol_12m_pct": 12.95,
+      "ml_pred_fwd_maxdd_12m_pct": -12.88,
+      "conformal_p90_crash_bound_pct": -21.31,
+      "rbsa_style": {
+        "large_pct": 59.2,
+        "mid_small_pct": 32.4,
+        "cash_arb_pct": 8.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.952
+      },
+      "hidden_mid_small_drift": false
+    },
+    "149361": {
+      "scheme_code": 149361,
+      "scheme_name": "Tata Corporate Bond Fund",
+      "sebi_category": "Corporate Bond",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.23,
+      "ml_pred_fwd_vol_12m_pct": 1.93,
+      "ml_pred_fwd_maxdd_12m_pct": -2.19,
+      "conformal_p90_crash_bound_pct": -10.62,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "149368": {
+      "scheme_code": 149368,
+      "scheme_name": "HDFC Multi Cap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.61,
+      "ml_pred_fwd_vol_12m_pct": 13.1,
+      "ml_pred_fwd_maxdd_12m_pct": -13.36,
+      "conformal_p90_crash_bound_pct": -21.78,
+      "rbsa_style": {
+        "large_pct": 54.4,
+        "mid_small_pct": 45.6,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.976
+      },
+      "hidden_mid_small_drift": false
+    },
+    "149569": {
+      "scheme_code": 149569,
+      "scheme_name": "Sundaram ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 12.04,
+      "ml_pred_fwd_vol_12m_pct": 14.67,
+      "ml_pred_fwd_maxdd_12m_pct": -14.97,
+      "conformal_p90_crash_bound_pct": -23.4,
+      "rbsa_style": {
+        "large_pct": 90.9,
+        "mid_small_pct": 0.5,
+        "cash_arb_pct": 8.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.95
+      },
+      "hidden_mid_small_drift": false
+    },
+    "149570": {
+      "scheme_code": 149570,
+      "scheme_name": "Sundaram ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.04,
+      "ml_pred_fwd_vol_12m_pct": 14.69,
+      "ml_pred_fwd_maxdd_12m_pct": -15.0,
+      "conformal_p90_crash_bound_pct": -23.43,
+      "rbsa_style": {
+        "large_pct": 90.9,
+        "mid_small_pct": 0.5,
+        "cash_arb_pct": 8.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.95
+      },
+      "hidden_mid_small_drift": false
+    },
+    "149669": {
+      "scheme_code": 149669,
+      "scheme_name": "Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund)",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.22,
+      "ml_pred_fwd_vol_12m_pct": 12.56,
+      "ml_pred_fwd_maxdd_12m_pct": -11.13,
+      "conformal_p90_crash_bound_pct": -19.55,
+      "rbsa_style": {
+        "large_pct": 50.0,
+        "mid_small_pct": 47.0,
+        "cash_arb_pct": 3.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.95
+      },
+      "hidden_mid_small_drift": false
+    },
+    "149882": {
+      "scheme_code": 149882,
+      "scheme_name": "SBI MultiCap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.24,
+      "ml_pred_fwd_vol_12m_pct": 12.29,
+      "ml_pred_fwd_maxdd_12m_pct": -11.2,
+      "conformal_p90_crash_bound_pct": -19.63,
+      "rbsa_style": {
+        "large_pct": 41.6,
+        "mid_small_pct": 44.4,
+        "cash_arb_pct": 12.6,
+        "gold_pct": 1.5,
+        "r2_style_fit": 0.897
+      },
+      "hidden_mid_small_drift": false
+    },
+    "150159": {
+      "scheme_code": 150159,
+      "scheme_name": "Baroda BNP Paribas ELSS Tax Saver Fund",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.61,
+      "ml_pred_fwd_vol_12m_pct": 12.83,
+      "ml_pred_fwd_maxdd_12m_pct": -12.63,
+      "conformal_p90_crash_bound_pct": -21.05,
+      "rbsa_style": {
+        "large_pct": 56.4,
+        "mid_small_pct": 40.1,
+        "cash_arb_pct": 3.5,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.949
+      },
+      "hidden_mid_small_drift": true
+    },
+    "150385": {
+      "scheme_code": 150385,
+      "scheme_name": "Baroda BNP Paribas Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 11.0,
+      "ml_pred_fwd_vol_12m_pct": 12.46,
+      "ml_pred_fwd_maxdd_12m_pct": -12.36,
+      "conformal_p90_crash_bound_pct": -20.79,
+      "rbsa_style": {
+        "large_pct": 50.4,
+        "mid_small_pct": 44.5,
+        "cash_arb_pct": 5.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.945
+      },
+      "hidden_mid_small_drift": true
+    },
+    "150387": {
+      "scheme_code": 150387,
+      "scheme_name": "Baroda BNP Paribas Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.01,
+      "ml_pred_fwd_vol_12m_pct": 12.46,
+      "ml_pred_fwd_maxdd_12m_pct": -12.38,
+      "conformal_p90_crash_bound_pct": -20.81,
+      "rbsa_style": {
+        "large_pct": 50.4,
+        "mid_small_pct": 44.5,
+        "cash_arb_pct": 5.1,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.945
+      },
+      "hidden_mid_small_drift": true
+    },
+    "151160": {
+      "scheme_code": 151160,
+      "scheme_name": "HSBC NIFTY NEXT 50 Index Fund",
+      "sebi_category": "Index/ETF",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 14.19,
+      "ml_pred_fwd_vol_12m_pct": 13.98,
+      "ml_pred_fwd_maxdd_12m_pct": -13.35,
+      "conformal_p90_crash_bound_pct": -21.78,
+      "rbsa_style": {
+        "large_pct": 45.9,
+        "mid_small_pct": 54.1,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.896
+      },
+      "hidden_mid_small_drift": true
+    },
+    "151232": {
+      "scheme_code": 151232,
+      "scheme_name": "TATA MULTICAP FUND",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.44,
+      "ml_pred_fwd_vol_12m_pct": 12.63,
+      "ml_pred_fwd_maxdd_12m_pct": -13.86,
+      "conformal_p90_crash_bound_pct": -22.29,
+      "rbsa_style": {
+        "large_pct": 46.2,
+        "mid_small_pct": 53.8,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.957
+      },
+      "hidden_mid_small_drift": false
+    },
+    "151377": {
+      "scheme_code": 151377,
+      "scheme_name": "ITI Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Regular",
+      "trailing_vol_1y_pct": 12.12,
+      "ml_pred_fwd_vol_12m_pct": 13.38,
+      "ml_pred_fwd_maxdd_12m_pct": -13.22,
+      "conformal_p90_crash_bound_pct": -21.65,
+      "rbsa_style": {
+        "large_pct": 49.5,
+        "mid_small_pct": 49.5,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 1.1,
+        "r2_style_fit": 0.945
+      },
+      "hidden_mid_small_drift": true
+    },
+    "151379": {
+      "scheme_code": 151379,
+      "scheme_name": "ITI Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.12,
+      "ml_pred_fwd_vol_12m_pct": 13.39,
+      "ml_pred_fwd_maxdd_12m_pct": -13.26,
+      "conformal_p90_crash_bound_pct": -21.69,
+      "rbsa_style": {
+        "large_pct": 49.4,
+        "mid_small_pct": 49.5,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 1.1,
+        "r2_style_fit": 0.945
+      },
+      "hidden_mid_small_drift": true
+    },
+    "151443": {
+      "scheme_code": 151443,
+      "scheme_name": "BANK OF INDIA MULTI CAP FUND",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 10.76,
+      "ml_pred_fwd_vol_12m_pct": 11.98,
+      "ml_pred_fwd_maxdd_12m_pct": -10.88,
+      "conformal_p90_crash_bound_pct": -19.31,
+      "rbsa_style": {
+        "large_pct": 31.0,
+        "mid_small_pct": 68.4,
+        "cash_arb_pct": 0.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.932
+      },
+      "hidden_mid_small_drift": false
+    },
+    "151471": {
+      "scheme_code": 151471,
+      "scheme_name": "NAVI ELSS TAX SAVER NIFTY50 INDEX FUND",
+      "sebi_category": "ELSS",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.91,
+      "ml_pred_fwd_vol_12m_pct": 15.44,
+      "ml_pred_fwd_maxdd_12m_pct": -18.07,
+      "conformal_p90_crash_bound_pct": -26.5,
+      "rbsa_style": {
+        "large_pct": 89.7,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 10.3,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.915
+      },
+      "hidden_mid_small_drift": false
+    },
+    "151792": {
+      "scheme_code": 151792,
+      "scheme_name": "Edelweiss Multi Asset Allocation Fund",
+      "sebi_category": "Multi Asset",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.27,
+      "ml_pred_fwd_vol_12m_pct": 2.96,
+      "ml_pred_fwd_maxdd_12m_pct": -2.37,
+      "conformal_p90_crash_bound_pct": -10.8,
+      "rbsa_style": {
+        "large_pct": 2.1,
+        "mid_small_pct": 0.3,
+        "cash_arb_pct": 97.6,
+        "gold_pct": 0.0,
+        "r2_style_fit": -0.035
+      },
+      "hidden_mid_small_drift": false
+    },
+    "151895": {
+      "scheme_code": 151895,
+      "scheme_name": "Bajaj Finserv Flexi Cap Fund",
+      "sebi_category": "Flexi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.05,
+      "ml_pred_fwd_vol_12m_pct": 12.7,
+      "ml_pred_fwd_maxdd_12m_pct": -12.58,
+      "conformal_p90_crash_bound_pct": -21.01,
+      "rbsa_style": {
+        "large_pct": 52.9,
+        "mid_small_pct": 37.4,
+        "cash_arb_pct": 9.2,
+        "gold_pct": 0.6,
+        "r2_style_fit": 0.928
+      },
+      "hidden_mid_small_drift": false
+    },
+    "152094": {
+      "scheme_code": 152094,
+      "scheme_name": "Edelweiss Multi Cap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 11.43,
+      "ml_pred_fwd_vol_12m_pct": 12.03,
+      "ml_pred_fwd_maxdd_12m_pct": -11.42,
+      "conformal_p90_crash_bound_pct": -19.84,
+      "rbsa_style": {
+        "large_pct": 45.5,
+        "mid_small_pct": 53.3,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 1.2,
+        "r2_style_fit": 0.967
+      },
+      "hidden_mid_small_drift": false
+    },
+    "152109": {
+      "scheme_code": 152109,
+      "scheme_name": "Parag Parikh Arbitrage Fund",
+      "sebi_category": "Arbitrage",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 1.63,
+      "ml_pred_fwd_vol_12m_pct": 3.14,
+      "ml_pred_fwd_maxdd_12m_pct": -2.36,
+      "conformal_p90_crash_bound_pct": -10.78,
+      "rbsa_style": null,
+      "hidden_mid_small_drift": false
+    },
+    "152237": {
+      "scheme_code": 152237,
+      "scheme_name": "Motilal Oswal Small Cap Fund",
+      "sebi_category": "Small Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.98,
+      "ml_pred_fwd_vol_12m_pct": 13.66,
+      "ml_pred_fwd_maxdd_12m_pct": -12.71,
+      "conformal_p90_crash_bound_pct": -21.13,
+      "rbsa_style": {
+        "large_pct": 0.0,
+        "mid_small_pct": 100.0,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.914
+      },
+      "hidden_mid_small_drift": false
+    },
+    "152474": {
+      "scheme_code": 152474,
+      "scheme_name": "Quantum Multi Asset Allocation Fund",
+      "sebi_category": "Multi Asset",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 7.46,
+      "ml_pred_fwd_vol_12m_pct": 9.39,
+      "ml_pred_fwd_maxdd_12m_pct": -8.36,
+      "conformal_p90_crash_bound_pct": -16.79,
+      "rbsa_style": {
+        "large_pct": 43.7,
+        "mid_small_pct": 0.0,
+        "cash_arb_pct": 42.1,
+        "gold_pct": 14.2,
+        "r2_style_fit": 0.897
+      },
+      "hidden_mid_small_drift": false
+    },
+    "152739": {
+      "scheme_code": 152739,
+      "scheme_name": "Franklin India Multi Cap Fund",
+      "sebi_category": "Multi Cap",
+      "plan_type": "Direct",
+      "trailing_vol_1y_pct": 12.41,
+      "ml_pred_fwd_vol_12m_pct": 13.24,
+      "ml_pred_fwd_maxdd_12m_pct": -12.73,
+      "conformal_p90_crash_bound_pct": -21.16,
+      "rbsa_style": {
+        "large_pct": 37.2,
+        "mid_small_pct": 62.8,
+        "cash_arb_pct": 0.0,
+        "gold_pct": 0.0,
+        "r2_style_fit": 0.935
+      },
+      "hidden_mid_small_drift": false
+    }
+  }
+}
