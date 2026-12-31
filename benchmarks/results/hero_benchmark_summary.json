@@ -1,0 +1,43 @@
+{
+  "seed": 20261204,
+  "version": "4.0.0",
+  "solver_engine": "Black-Litterman + Piecewise Rockafellar-Uryasev CVaR-LP",
+  "households_solved": 500,
+  "total_runtime_sec": 31.66,
+  "mean_solve_latency_ms": 63.11,
+  "p95_solve_latency_ms": 87.69,
+  "comparison": [
+    {
+      "regime": "Risk-Matched Retail Status Quo (FD + Reg Equity + Churn)",
+      "post_tax_real_cagr_pct": 0.93,
+      "ten_yr_real_corpus_on_10L_lakh": 10.97,
+      "mean_cvar95_pct": 13.42,
+      "return_to_cvar_efficiency": 0.069,
+      "mean_neff_bets": 1.32,
+      "horizon_and_risk_violations_pct": 100.0
+    },
+    {
+      "regime": "Risk-Matched Standard Index + Debt (No Sec 50AA/Goal Solver)",
+      "post_tax_real_cagr_pct": 1.68,
+      "ten_yr_real_corpus_on_10L_lakh": 11.82,
+      "mean_cvar95_pct": 12.4,
+      "return_to_cvar_efficiency": 0.136,
+      "mean_neff_bets": 1.85,
+      "horizon_and_risk_violations_pct": 100.0
+    },
+    {
+      "regime": "ARTHA-PRAMANA v4.0 (CVaR-LP + ML Risk + Tax-Aware Engine)",
+      "post_tax_real_cagr_pct": 2.9,
+      "ten_yr_real_corpus_on_10L_lakh": 13.31,
+      "mean_cvar95_pct": 18.23,
+      "return_to_cvar_efficiency": 0.159,
+      "mean_neff_bets": 2.38,
+      "mean_liquidity_days": 8.8,
+      "mean_goal_funding_prob_pct": 74.0,
+      "horizon_and_risk_violations_pct": 0.0
+    }
+  ],
+  "real_alpha_vs_status_quo_bps": 197.3,
+  "real_alpha_vs_standard_index_debt_bps": 121.8,
+  "mean_sec50aa_arbitrage_advantage_bps": 132.5
+}
