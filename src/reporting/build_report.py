@@ -283,6 +283,7 @@ def build_report() -> Path:
         "3. AMFI Daily NAV Master (14,492 live schemes, 38 SEBI classes, Dec 2026), 387,723 daily NAV rows, SEBI MF Stress Tests.",
         "4. Income Tax Act (Finance Act 2024 & FY26-27): New Regime Slabs, Sec 80CCD(2), Sec 87A, Sec 111A, Sec 112A (Rs. 1.25L), Sec 50AA.",
         "5. RBI CPI Inflation (6.09%, Oct 2026), RBI Repo Rate (5.50%), 10Y G-Sec Yield (7.30%), PPF (7.10%), DICGC (Rs. 5L Cap).",
+        "6. Live Application & Source Repository: https://artha-pramana.onrender.com | https://github.com/ApurvvGupta/ARTHA-PRAMANA",
     ]
     for r in refs:
         p = doc.add_paragraph()

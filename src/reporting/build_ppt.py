@@ -228,11 +228,12 @@ def _build_slide_01_title(prs: Presentation, ins: dict, meta: dict) -> None:
     live_url = meta["live_url"]
     has_live = live_url.startswith("http") and "127.0.0.1" not in live_url
     link_target = live_url if has_live else meta["repo_url"]
-    link_heading = "Live Deployed Application:" if has_live else "Project Demo & Source Repository:"
-    _rect(s, 0.65, 5.34, 7.55, 0.90, fill=C_BG_TINT, line=C_BORDER, lw=1.0)
-    _tb(s, 0.80, 5.44, 7.25, 0.24, link_heading, sz=11.0, bold=True, color=C_NAVY)
-    _tb(s, 0.80, 5.70, 7.25, 0.26, link_target, sz=11.5, bold=True, color=C_BLUE, link_url=link_target)
-    _tb(s, 0.80, 5.96, 7.25, 0.22, f"Dataset: {ds['amfi_live_schemes_parsed']:,} AMFI Schemes | {ds['deep_daily_nav_rows']:,} Daily NAVs | SEBI DEPA FY26 Study", sz=9.8, color=C_SLATE)
+    _rect(s, 0.65, 5.22, 7.55, 1.12, fill=C_BG_TINT, line=C_BORDER, lw=1.0)
+    _tb(s, 0.80, 5.30, 1.45, 0.24, "Live Web App:", sz=10.8, bold=True, color=C_NAVY)
+    _tb(s, 2.25, 5.30, 5.85, 0.24, link_target, sz=10.8, bold=True, color=C_BLUE, link_url=link_target)
+    _tb(s, 0.80, 5.58, 1.45, 0.24, "GitHub Repo:", sz=10.8, bold=True, color=C_NAVY)
+    _tb(s, 2.25, 5.58, 5.85, 0.24, meta["repo_url"], sz=10.8, bold=True, color=C_BLUE, link_url=meta["repo_url"])
+    _tb(s, 0.80, 5.92, 7.25, 0.26, f"Dataset: {ds['amfi_live_schemes_parsed']:,} AMFI Schemes | {ds['deep_daily_nav_rows']:,} Daily NAVs | SEBI DEPA FY26 Study", sz=9.8, color=C_SLATE)
 
     # Right Side: Real Working Application Screenshot
     _figure(s, SHOT_DIR / "ui_goals.png", 8.55, 0.98, 4.35, "Fig 1: ARTHA-PRAMANA Goal Planner Web App", max_h=3.6)
@@ -555,20 +556,19 @@ def _build_slide_12_thank_you(prs: Presentation, ins: dict, bench: dict, meta: d
     has_live = live_url.startswith("http") and "127.0.0.1" not in live_url
     link_target = live_url if has_live else meta["repo_url"]
     _rect(s, 0.55, 4.02, 7.20, 2.38, fill=C_BG_TINT, line=C_NAVY, lw=1.0)
-    _tb(s, 0.72, 4.12, 5.10, 0.26, "Team Details & Project Access", sz=12.5, bold=True, color=C_NAVY)
+    _tb(s, 0.72, 4.10, 5.10, 0.24, "Team Details & Project Access", sz=12.2, bold=True, color=C_NAVY)
     _tb(
-        s, 0.72, 4.44, 5.15, 1.12,
+        s, 0.72, 4.38, 5.15, 0.98,
         f"Institute: {meta['institute']}\n"
         "• Apurv Gupta (Mathematics and Computing)\n"
         "• Aditya Kumar Mishra (Computer Science and Engineering)\n"
         "• Vanshika Somvanshi (Electronics Engineering)",
-        sz=11.0, color=C_CHARCOAL, ls=1.22,
+        sz=10.6, color=C_CHARCOAL, ls=1.18,
     )
-    _tb(
-        s, 0.72, 5.66, 5.15, 0.62,
-        f"{'Live Web App URL' if has_live else 'Project Code & Working App'}:\n{link_target}",
-        sz=11.0, bold=True, color=C_BLUE, ls=1.20, link_url=link_target,
-    )
+    _tb(s, 0.72, 5.44, 1.30, 0.24, "Live Web App:", sz=10.6, bold=True, color=C_NAVY)
+    _tb(s, 2.02, 5.44, 3.85, 0.24, link_target, sz=10.6, bold=True, color=C_BLUE, link_url=link_target)
+    _tb(s, 0.72, 5.74, 1.30, 0.24, "GitHub Repo:", sz=10.6, bold=True, color=C_NAVY)
+    _tb(s, 2.02, 5.74, 3.85, 0.44, meta["repo_url"], sz=10.4, bold=True, color=C_BLUE, link_url=meta["repo_url"])
 
     qr_file = Path(meta["qr_path"]) if meta["qr_path"] else None
     if qr_file and qr_file.exists():

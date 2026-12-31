@@ -25,8 +25,9 @@ function Invoke-ComRetry([scriptblock]$fn) {{
     for ($i = 0; $i -lt 12; $i++) {{
         try {{ return (& $fn) }}
         catch {{
-            if (($_.Exception.ToString() -match '80010001|rejected|busy') -and $i -lt 11) {{
-                Start-Sleep -Milliseconds 600
+            $msg = ($_ | Out-String) + $_.Exception.ToString()
+            if (($msg -match '80010001|rejected|busy') -and $i -lt 11) {{
+                Start-Sleep -Milliseconds 700
                 continue
             }}
             throw
@@ -38,7 +39,7 @@ $pptApp = New-Object -ComObject PowerPoint.Application
 $pptApp.DisplayAlerts = 1
 $pres = $null
 try {{
-    $pres = Invoke-ComRetry {{ $pptApp.Presentations.Open('{PPTX_PATH}', $true, $false, $true) }}
+    $pres = Invoke-ComRetry {{ $pptApp.Presentations.Open('{PPTX_PATH}', $true, $false, $false) }}
     Invoke-ComRetry {{ $pres.SaveAs('{PPT_PDF}', 32) }} | Out-Null
 }} finally {{
     if ($pres) {{ try {{ Invoke-ComRetry {{ $pres.Close() }} }} catch {{}} }}

@@ -2,6 +2,9 @@
 
 Tax- and risk-aware mutual fund goal planner and portfolio audit tool for Indian investors and SEBI Registered Investment Advisers (Themes 1, 2 and 4).
 
+- **Live Deployed Web Application:** https://artha-pramana.onrender.com *(first load after idle may take ~45s on Render free tier)*
+- **GitHub Repository:** https://github.com/ApurvvGupta/ARTHA-PRAMANA
+
 **Team (Rajiv Gandhi Institute of Petroleum Technology, Bengaluru):**
 - Apurv Gupta (Branch - Mathematics and Computing)
 - Aditya Kumar Mishra (Branch - Computer Science and Engineering)
