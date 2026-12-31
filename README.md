@@ -1,19 +1,25 @@
-# ARTHA-PRAMANA — NISM Ideathon 2026
+# ARTHA-PRAMANA (NISM Ideathon 2026)
 
-**Empirical, Tax- & Behavior-Aware Goal Intelligence Engine for Indian Investors & RIAs**  
-*Aligned with NISM Ideathon 2026 Themes 1 (Informed Investing), 2 (Credible Risk/Return Info), and 4 (Financial Inclusion)*
+Tax- and risk-aware mutual fund goal planner and portfolio audit tool for Indian investors and SEBI Registered Investment Advisers (Themes 1, 2 and 4).
 
-## Core Architecture
-- **14,492 Live AMFI Share Classes (38 SEBI Categories)** & **387,723 Daily Historical NAV Observations** (`1,571` matched Direct-vs-Regular twins)
-- **Convex Multi-Constraint Goal Optimizer:** Black-Litterman + 8-segment piecewise-regularized Rockafellar-Uryasev `CVaR-LP` (`scipy.optimize.linprog` HiGHS) enforcing 6-month `85/15` Liquid-first emergency lock, Sec `50AA` Arbitrage edge, Sec `87A` Marginal Relief, `80CCD(2)` Basic+DA / `₹7.5L` Sec `17(2)(vii)` limits, `24M` Target-Date STP rules, and `-20% / -35%` crash stress testing
-- **Portfolio X-Ray & FIFO Tax Harvester:** Local PyMuPDF AES/RC4 encrypted CAMS/KFintech CAS PDF ingestion with unit-FIFO redemption netting, `₹1.25L` Sec `112A` & Finance Act 2024 (`12m/24m` Gold ETF vs FoF) switch calendars, and **Sharpe RBSA** hidden Mid/Smallcap style-drift detection
-- **Walk-Forward ML Risk Engine (370-Day Embargo):** Calibrated 12M forward volatility (`OOS R² = 0.400`) & Conformal `P90` crash bounds (`88.9%` empirical coverage), strictly excluding non-stationary return/crash timing
-- **Multilingual Financial Inclusion:** Progressive-disclosure 5-view workstation supporting Advisor Mode & plain-language Citizen Mode across **10 Indian languages** (`English`, `Hindi`, `Bengali`, `Tamil`, `Telugu`, `Kannada`, `Marathi`, `Gujarati`, `Malayalam`, `Punjabi`)
+**Team (Rajiv Gandhi Institute of Petroleum Technology, Bengaluru):**
+- Apurv Gupta (Branch - Mathematics and Computing)
+- Aditya Kumar Mishra (Branch - Computer Science and Engineering)
+- Vanshika Somvanshi (Branch - Electronics Engineering)
 
-## Quick Commands
+## Key Features
+- **Real AMFI & Regulatory Data:** Covers 14,492 mutual fund schemes across 38 SEBI categories, 1,571 matched Direct-vs-Regular twins, 387,723 daily historical NAV rows, and SEBI FY26 DEPA telemetry.
+- **Constrained Goal Planner:** Uses Black-Litterman + CVaR linear optimization (SciPy HiGHS) across existing MF, EPF/PPF, and Section 80CCD(2) employer NPS balances, filling a 6-month emergency fund first and checking Rs. 5L DICGC bank limits and Sec 50AA tax rules.
+- **CAS PDF X-Ray & Tax Harvester:** Locally parses encrypted CAMS/KFintech CAS PDF statements using PyMuPDF, tracks FIFO tax lots, detects overlapping holdings and style drift, and builds a Direct-plan switch `.CSV` inside the Rs. 1.25 lakh Sec 112A limit.
+- **Time-Machine, Claim Checker & 10-Language Mode:** Stress-tests viral return claims across 3,000 real AMFI trajectories, replays 2018-2026 history, and translates Citizen mode into English, Hindi, Bengali, Tamil, Telugu, Kannada, Marathi, Gujarati, Malayalam, and Punjabi with audio playback.
+
+## Quick Run Locally
 ```powershell
 $env:PYTHONPATH = "src"
 .\.venv\Scripts\python.exe -m pytest -v
 .\.venv\Scripts\python.exe benchmarks\benchmark_hero.py
 .\.venv\Scripts\uvicorn.exe artha_pramana.api:app --host 127.0.0.1 --port 8001
 ```
+
+## Cloud Deployment
+See [DEPLOY.md](DEPLOY.md) for Docker, Hugging Face Spaces, and Render setup (`Dockerfile`, `requirements.txt`, `render.yaml`, `Procfile`).
