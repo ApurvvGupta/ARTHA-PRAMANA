@@ -1,0 +1,113 @@
+{
+  "source_study": "SEBI DEPA Study: Profits and Losses of Individuals in the Equity Derivatives Segment (FY25-FY26, Aug 2026)",
+  "aggregate": {
+    "fy25_traders_lakh": 98.15,
+    "fy25_loss_makers_pct": 90.86,
+    "fy25_net_loss_cr": -111798,
+    "fy25_avg_loss_per_trader_inr": -113906,
+    "fy26_sample_traders_lakh": 78.6,
+    "fy26_total_active_traders_lakh": 87.5,
+    "fy26_loss_makers_pct": 87.7,
+    "fy26_net_loss_cr": -91685,
+    "fy26_avg_loss_all_inr": -116648,
+    "fy26_avg_loss_of_losers_inr": -147132,
+    "fy26_avg_profit_of_winners_inr": 122000,
+    "fy25_fy26_combined_net_loss_cr": -203483,
+    "fy25_fy26_unique_traders_lakh": 122.6,
+    "fy25_fy26_loss_makers_pct": 91.0
+  },
+  "experience_paradox_table24_fy26": {
+    "new_traders_lakh": 19.44,
+    "new_traders_loss_pct": 87.81,
+    "new_traders_avg_loss_inr": -58620,
+    "new_traders_turnover_to_portfolio_x": 19.22,
+    "regular_traders_lakh": 59.16,
+    "regular_traders_loss_pct": 87.69,
+    "regular_traders_avg_loss_inr": -135716,
+    "regular_traders_turnover_to_portfolio_x": 45.74
+  },
+  "product_loss_rates_fy26": {
+    "Index Options": {
+      "traders_lakh": 74.78,
+      "loss_makers_pct": 87.0,
+      "net_loss_cr": -71269
+    },
+    "Stock Options": {
+      "traders_lakh": 29.56,
+      "loss_makers_pct": 76.0,
+      "net_loss_cr": -12654
+    },
+    "Stock Futures": {
+      "traders_lakh": 4.19,
+      "loss_makers_pct": 64.0,
+      "net_loss_cr": -5941
+    },
+    "Index Futures": {
+      "traders_lakh": 2.55,
+      "loss_makers_pct": 62.0,
+      "net_loss_cr": -1821
+    }
+  },
+  "demographics_and_cohorts_fy26": {
+    "age_below_30_loss_pct": 89.0,
+    "age_above_60_loss_pct": 81.0,
+    "income_below_5L_share_of_traders_pct": 73.0,
+    "income_below_5L_loss_pct": 88.0,
+    "income_below_5L_share_of_losses_pct": 53.0,
+    "income_above_1cr_loss_pct": 81.0,
+    "zero_dte_fy25_pct": 70.0,
+    "zero_dte_fy26_pct": 59.0
+  },
+  "equity_portfolio_vs_loss_chart46_table31": {
+    "small_portfolio_below_1L": {
+      "share_of_traders_pct": 78.0,
+      "share_of_losses_pct": 70.0,
+      "avg_portfolio_inr": 10280,
+      "avg_turnover_inr": 17115978,
+      "turnover_to_portfolio_x": 1664.93,
+      "avg_net_loss_inr": -100073,
+      "loss_rate_pct": 92.9
+    },
+    "medium_portfolio_1L_to_10L": {
+      "avg_portfolio_inr": 928311,
+      "avg_turnover_inr": 40436313,
+      "turnover_to_portfolio_x": 43.56,
+      "avg_net_loss_inr": -152049,
+      "loss_rate_pct": 87.6
+    },
+    "large_portfolio_above_1Cr": {
+      "share_of_losses_pct": 4.0,
+      "avg_portfolio_inr": 56652992,
+      "avg_turnover_inr": 464497597,
+      "turnover_to_portfolio_x": 8.2,
+      "avg_net_loss_inr": -719029,
+      "loss_rate_above_10cr_pct": 58.3
+    },
+    "high_turnover_small_portfolio_cluster": {
+      "share_of_traders_pct": 13.0,
+      "share_of_losses_pct": 52.0,
+      "loss_rate_pct": 93.0
+    }
+  },
+  "transaction_cost_breakdown_fy26": {
+    "brokerage_pct": 44.0,
+    "stt_pct": 27.0,
+    "exchange_charges_pct": 16.0,
+    "gst_pct": 11.0,
+    "stamp_duty_pct": 1.0,
+    "sebi_fees_pct": 1.0,
+    "tc_share_of_gross_loss_losers_pct": 35.0,
+    "tc_share_of_gross_profit_winners_pct": 21.0,
+    "gross_winners_flipped_to_net_losers_fy26_lakh": 4.4
+  },
+  "sebi_investor_survey_2025": {
+    "households_surveyed": 90000,
+    "awareness_pct": 63.0,
+    "participation_pct": 9.5,
+    "urban_participation_pct": 15.0,
+    "rural_participation_pct": 6.0,
+    "capital_preservation_priority_pct": 80.0,
+    "genz_conservative_pct": 79.0,
+    "finfluencer_following_pct": 62.0
+  }
+}

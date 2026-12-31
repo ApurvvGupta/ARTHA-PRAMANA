@@ -1,0 +1,491 @@
+{
+  "dataset_scale": {
+    "amfi_live_schemes_parsed": 14492,
+    "amfi_matched_direct_regular_pairs": 1571,
+    "deep_history_schemes": 137,
+    "deep_daily_nav_rows": 387723,
+    "cpi_inflation_oct_2026_pct": 6.09,
+    "rbi_repo_pct": 5.5,
+    "gsec_10y_pct": 7.3
+  },
+  "discovery_1_direct_vs_regular_leak": {
+    "total_amfi_matched_pairs": 1571,
+    "overall_median_nav_premium_pct": 4.56,
+    "fifteen_year_sip_15k_drag_inr": 685777.0,
+    "category_breakdown": [
+      {
+        "sebi_category": "Index/ETF",
+        "count": 309,
+        "median": 1.34,
+        "mean": 1.86,
+        "max": 10.98
+      },
+      {
+        "sebi_category": "Sectoral/Thematic",
+        "count": 245,
+        "median": 5.13,
+        "mean": 7.2,
+        "max": 22.22
+      },
+      {
+        "sebi_category": "Ultra Short / Money Market",
+        "count": 74,
+        "median": 3.62,
+        "mean": 5.25,
+        "max": 51.06
+      },
+      {
+        "sebi_category": "FoF Domestic",
+        "count": 72,
+        "median": 2.16,
+        "mean": 3.63,
+        "max": 14.43
+      },
+      {
+        "sebi_category": "Flexi Cap",
+        "count": 45,
+        "median": 9.79,
+        "mean": 8.95,
+        "max": 19.0
+      },
+      {
+        "sebi_category": "ELSS",
+        "count": 44,
+        "median": 12.57,
+        "mean": 11.52,
+        "max": 20.95
+      },
+      {
+        "sebi_category": "Close-Ended FMP/Income",
+        "count": 42,
+        "median": 1.4,
+        "mean": 1.69,
+        "max": 4.32
+      },
+      {
+        "sebi_category": "Solution Oriented",
+        "count": 41,
+        "median": 11.06,
+        "mean": 10.69,
+        "max": 23.84
+      },
+      {
+        "sebi_category": "FoF Overseas",
+        "count": 41,
+        "median": 6.48,
+        "mean": 7.34,
+        "max": 15.53
+      },
+      {
+        "sebi_category": "Balanced Advantage",
+        "count": 37,
+        "median": 9.48,
+        "mean": 9.92,
+        "max": 20.63
+      },
+      {
+        "sebi_category": "Multi Asset",
+        "count": 36,
+        "median": 4.17,
+        "mean": 5.12,
+        "max": 17.69
+      },
+      {
+        "sebi_category": "Small Cap",
+        "count": 35,
+        "median": 11.24,
+        "mean": 9.43,
+        "max": 19.13
+      },
+      {
+        "sebi_category": "Arbitrage",
+        "count": 35,
+        "median": 5.49,
+        "mean": 5.13,
+        "max": 9.69
+      },
+      {
+        "sebi_category": "Large & Mid Cap",
+        "count": 35,
+        "median": 10.89,
+        "mean": 10.43,
+        "max": 22.62
+      },
+      {
+        "sebi_category": "Large Cap",
+        "count": 33,
+        "median": 12.4,
+        "mean": 12.43,
+        "max": 22.14
+      },
+      {
+        "sebi_category": "Mid Cap",
+        "count": 33,
+        "median": 12.62,
+        "mean": 11.17,
+        "max": 22.11
+      },
+      {
+        "sebi_category": "Liquid",
+        "count": 32,
+        "median": 1.25,
+        "mean": 4.51,
+        "max": 76.03
+      },
+      {
+        "sebi_category": "Aggressive Hybrid",
+        "count": 31,
+        "median": 14.04,
+        "mean": 13.11,
+        "max": 21.97
+      },
+      {
+        "sebi_category": "Multi Cap",
+        "count": 30,
+        "median": 5.12,
+        "mean": 7.24,
+        "max": 20.92
+      },
+      {
+        "sebi_category": "Focused",
+        "count": 28,
+        "median": 12.12,
+        "mean": 12.33,
+        "max": 19.83
+      },
+      {
+        "sebi_category": "Gilt",
+        "count": 28,
+        "median": 8.49,
+        "mean": 14.1,
+        "max": 92.25
+      },
+      {
+        "sebi_category": "Medium/Long Duration",
+        "count": 27,
+        "median": 9.52,
+        "mean": 9.56,
+        "max": 13.93
+      },
+      {
+        "sebi_category": "Value/Contra",
+        "count": 25,
+        "median": 10.38,
+        "mean": 10.56,
+        "max": 21.53
+      },
+      {
+        "sebi_category": "Equity Savings",
+        "count": 24,
+        "median": 11.83,
+        "mean": 11.0,
+        "max": 19.3
+      },
+      {
+        "sebi_category": "Dynamic Bond",
+        "count": 23,
+        "median": 9.49,
+        "mean": 9.14,
+        "max": 15.55
+      },
+      {
+        "sebi_category": "Short Duration",
+        "count": 21,
+        "median": 9.5,
+        "mean": 8.55,
+        "max": 16.0
+      },
+      {
+        "sebi_category": "Corporate Bond",
+        "count": 20,
+        "median": 3.69,
+        "mean": 4.82,
+        "max": 12.52
+      },
+      {
+        "sebi_category": "Overnight",
+        "count": 20,
+        "median": 0.8,
+        "mean": 1.11,
+        "max": 6.16
+      },
+      {
+        "sebi_category": "Banking & PSU",
+        "count": 19,
+        "median": 4.29,
+        "mean": 4.36,
+        "max": 8.51
+      },
+      {
+        "sebi_category": "Gold/Silver FoF",
+        "count": 19,
+        "median": 1.79,
+        "mean": 2.93,
+        "max": 9.17
+      },
+      {
+        "sebi_category": "Conservative Hybrid",
+        "count": 17,
+        "median": 12.2,
+        "mean": 12.27,
+        "max": 24.46
+      },
+      {
+        "sebi_category": "Credit Risk",
+        "count": 13,
+        "median": 10.9,
+        "mean": 10.66,
+        "max": 14.1
+      },
+      {
+        "sebi_category": "Other Debt/Income",
+        "count": 13,
+        "median": 1.5,
+        "mean": 2.37,
+        "max": 10.23
+      },
+      {
+        "sebi_category": "Gold ETF",
+        "count": 12,
+        "median": 1.71,
+        "mean": 2.45,
+        "max": 5.86
+      },
+      {
+        "sebi_category": "Floater / Short Debt",
+        "count": 12,
+        "median": 2.99,
+        "mean": 4.14,
+        "max": 10.21
+      }
+    ]
+  },
+  "discovery_2_performance_chasing_backtest": {
+    "equity_funds_tested": 60,
+    "rebalance_windows_evaluated": 40,
+    "mean_spearman_rank_ic_1y_to_fwd3y": 0.108,
+    "top_quintile_vs_median_fwd_3y_cagr_pct": 1.69,
+    "bottom_quintile_vs_median_fwd_3y_cagr_pct": 0.97,
+    "top_quintile_win_rate_above_median_pct": 57.2,
+    "annual_winner_turnover_churn_pct": 73.4,
+    "interpretation": "Across Indian equity MFs, chasing trailing 1-year Top-20% winners exhibits low rank predictability (IC=0.11) and forces ~73% annual portfolio churn triggering STCG/LTCG tax leakage."
+  },
+  "discovery_3_post_tax_real_return_matrix": [
+    {
+      "asset_class": "Bank FD (1\u20133Y Retail)",
+      "gross_5y_cagr_pct": 6.4,
+      "slab_0_pct_real": 0.29,
+      "slab_15_pct_real": -0.65,
+      "slab_30_pct_real": -1.59,
+      "slab_30_pct_nominal": 4.4
+    },
+    {
+      "asset_class": "Corporate Bond Fund (Direct)",
+      "gross_5y_cagr_pct": 6.11,
+      "slab_0_pct_real": 0.02,
+      "slab_15_pct_real": -0.84,
+      "slab_30_pct_real": -1.71,
+      "slab_30_pct_nominal": 4.28
+    },
+    {
+      "asset_class": "Liquid Fund (Direct)",
+      "gross_5y_cagr_pct": 6.46,
+      "slab_0_pct_real": 0.35,
+      "slab_15_pct_real": -0.55,
+      "slab_30_pct_real": -1.47,
+      "slab_30_pct_nominal": 4.53
+    },
+    {
+      "asset_class": "Arbitrage Fund (Direct)",
+      "gross_5y_cagr_pct": 6.85,
+      "slab_0_pct_real": 0.72,
+      "slab_15_pct_real": 0.72,
+      "slab_30_pct_real": 0.72,
+      "slab_30_pct_nominal": 6.85
+    },
+    {
+      "asset_class": "Balanced Advantage (Direct)",
+      "gross_5y_cagr_pct": 9.67,
+      "slab_0_pct_real": 3.27,
+      "slab_15_pct_real": 3.27,
+      "slab_30_pct_real": 3.27,
+      "slab_30_pct_nominal": 9.56
+    },
+    {
+      "asset_class": "Large Cap / Nifty 50 (Direct)",
+      "gross_5y_cagr_pct": 11.18,
+      "slab_0_pct_real": 4.52,
+      "slab_15_pct_real": 4.52,
+      "slab_30_pct_real": 4.52,
+      "slab_30_pct_nominal": 10.88
+    },
+    {
+      "asset_class": "Flexi Cap (Direct)",
+      "gross_5y_cagr_pct": 12.63,
+      "slab_0_pct_real": 5.72,
+      "slab_15_pct_real": 5.72,
+      "slab_30_pct_real": 5.72,
+      "slab_30_pct_nominal": 12.16
+    },
+    {
+      "asset_class": "Small Cap (Direct)",
+      "gross_5y_cagr_pct": 15.0,
+      "slab_0_pct_real": 7.71,
+      "slab_15_pct_real": 7.71,
+      "slab_30_pct_real": 7.71,
+      "slab_30_pct_nominal": 14.27
+    },
+    {
+      "asset_class": "Gold FoF/ETF (Direct)",
+      "gross_5y_cagr_pct": 20.0,
+      "slab_0_pct_real": 11.3,
+      "slab_15_pct_real": 11.3,
+      "slab_30_pct_real": 11.3,
+      "slab_30_pct_nominal": 18.07
+    }
+  ],
+  "discovery_4_diworsification_audit": {
+    "naive_5_equity_bundle": {
+      "schemes_used": [
+        "BANDHAN LARGE CAP FUND",
+        "BANDHAN Nifty 50 Index Fund",
+        "BANDHAN Flexi Cap Fund",
+        "Baroda BNP Paribas Multi Cap Fund",
+        "Quantum ELSS Tax Saver Fund"
+      ],
+      "mean_pairwise_correlation": 0.931,
+      "effective_bets_neff": 1.32,
+      "annualized_vol_pct": 13.43,
+      "five_year_max_drawdown_pct": -18.01,
+      "cvar95_annualized_tail_pct": 32.25
+    },
+    "artha_pramana_diversified_bundle": {
+      "schemes_used": [
+        "BANDHAN Nifty 50 Index Fund",
+        "Franklin India Mid Cap Fund",
+        "BANDHAN Arbitrage Fund",
+        "HDFC Gold ETF Fund of Fund"
+      ],
+      "mean_pairwise_correlation": 0.085,
+      "effective_bets_neff": 2.37,
+      "annualized_vol_pct": 8.58,
+      "five_year_max_drawdown_pct": -9.59,
+      "cvar95_annualized_tail_pct": 20.48
+    },
+    "tail_cvar_reduction_pct": 36.5,
+    "drawdown_reduction_pct": 46.8
+  },
+  "discovery_5_sebi_depa_fy26_and_survey": {
+    "source_study": "SEBI DEPA Study: Profits and Losses of Individuals in the Equity Derivatives Segment (FY25-FY26, Aug 2026)",
+    "aggregate": {
+      "fy25_traders_lakh": 98.15,
+      "fy25_loss_makers_pct": 90.86,
+      "fy25_net_loss_cr": -111798,
+      "fy25_avg_loss_per_trader_inr": -113906,
+      "fy26_sample_traders_lakh": 78.6,
+      "fy26_total_active_traders_lakh": 87.5,
+      "fy26_loss_makers_pct": 87.7,
+      "fy26_net_loss_cr": -91685,
+      "fy26_avg_loss_all_inr": -116648,
+      "fy26_avg_loss_of_losers_inr": -147132,
+      "fy26_avg_profit_of_winners_inr": 122000,
+      "fy25_fy26_combined_net_loss_cr": -203483,
+      "fy25_fy26_unique_traders_lakh": 122.6,
+      "fy25_fy26_loss_makers_pct": 91.0
+    },
+    "experience_paradox_table24_fy26": {
+      "new_traders_lakh": 19.44,
+      "new_traders_loss_pct": 87.81,
+      "new_traders_avg_loss_inr": -58620,
+      "new_traders_turnover_to_portfolio_x": 19.22,
+      "regular_traders_lakh": 59.16,
+      "regular_traders_loss_pct": 87.69,
+      "regular_traders_avg_loss_inr": -135716,
+      "regular_traders_turnover_to_portfolio_x": 45.74
+    },
+    "product_loss_rates_fy26": {
+      "Index Options": {
+        "traders_lakh": 74.78,
+        "loss_makers_pct": 87.0,
+        "net_loss_cr": -71269
+      },
+      "Stock Options": {
+        "traders_lakh": 29.56,
+        "loss_makers_pct": 76.0,
+        "net_loss_cr": -12654
+      },
+      "Stock Futures": {
+        "traders_lakh": 4.19,
+        "loss_makers_pct": 64.0,
+        "net_loss_cr": -5941
+      },
+      "Index Futures": {
+        "traders_lakh": 2.55,
+        "loss_makers_pct": 62.0,
+        "net_loss_cr": -1821
+      }
+    },
+    "demographics_and_cohorts_fy26": {
+      "age_below_30_loss_pct": 89.0,
+      "age_above_60_loss_pct": 81.0,
+      "income_below_5L_share_of_traders_pct": 73.0,
+      "income_below_5L_loss_pct": 88.0,
+      "income_below_5L_share_of_losses_pct": 53.0,
+      "income_above_1cr_loss_pct": 81.0,
+      "zero_dte_fy25_pct": 70.0,
+      "zero_dte_fy26_pct": 59.0
+    },
+    "equity_portfolio_vs_loss_chart46_table31": {
+      "small_portfolio_below_1L": {
+        "share_of_traders_pct": 78.0,
+        "share_of_losses_pct": 70.0,
+        "avg_portfolio_inr": 10280,
+        "avg_turnover_inr": 17115978,
+        "turnover_to_portfolio_x": 1664.93,
+        "avg_net_loss_inr": -100073,
+        "loss_rate_pct": 92.9
+      },
+      "medium_portfolio_1L_to_10L": {
+        "avg_portfolio_inr": 928311,
+        "avg_turnover_inr": 40436313,
+        "turnover_to_portfolio_x": 43.56,
+        "avg_net_loss_inr": -152049,
+        "loss_rate_pct": 87.6
+      },
+      "large_portfolio_above_1Cr": {
+        "share_of_losses_pct": 4.0,
+        "avg_portfolio_inr": 56652992,
+        "avg_turnover_inr": 464497597,
+        "turnover_to_portfolio_x": 8.2,
+        "avg_net_loss_inr": -719029,
+        "loss_rate_above_10cr_pct": 58.3
+      },
+      "high_turnover_small_portfolio_cluster": {
+        "share_of_traders_pct": 13.0,
+        "share_of_losses_pct": 52.0,
+        "loss_rate_pct": 93.0
+      }
+    },
+    "transaction_cost_breakdown_fy26": {
+      "brokerage_pct": 44.0,
+      "stt_pct": 27.0,
+      "exchange_charges_pct": 16.0,
+      "gst_pct": 11.0,
+      "stamp_duty_pct": 1.0,
+      "sebi_fees_pct": 1.0,
+      "tc_share_of_gross_loss_losers_pct": 35.0,
+      "tc_share_of_gross_profit_winners_pct": 21.0,
+      "gross_winners_flipped_to_net_losers_fy26_lakh": 4.4
+    },
+    "sebi_investor_survey_2025": {
+      "households_surveyed": 90000,
+      "awareness_pct": 63.0,
+      "participation_pct": 9.5,
+      "urban_participation_pct": 15.0,
+      "rural_participation_pct": 6.0,
+      "capital_preservation_priority_pct": 80.0,
+      "genz_conservative_pct": 79.0,
+      "finfluencer_following_pct": 62.0
+    }
+  }
+}

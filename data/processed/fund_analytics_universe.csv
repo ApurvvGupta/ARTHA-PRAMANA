@@ -1,0 +1,138 @@
+scheme_code,scheme_name,amc,sebi_category,plan_type,base_key,start_date,end_date,n_days,latest_nav,cagr_1y_pct,cagr_3y_pct,cagr_5y_pct,cagr_10y_pct,ann_vol_pct,max_drawdown_pct,worst_rolling_1y_pct,ulcer_index,daily_cvar_95_pct,sharpe,sortino
+119018,HDFC Large Cap Fund,HDFC Mutual Fund,Large Cap,Direct,hdfc large cap fund,2013-01-01,2026-12-02,3425,1287.568,1.09,8.87,12.29,13.61,13.69,-16.36,-35.36,6.05,-1.973,0.461,0.615
+118531,Franklin India Large Cap Fund,Franklin Templeton Mutual Fund,Large Cap,Direct,franklin india large cap fund,2013-01-01,2026-12-02,3424,1218.2995,2.97,11.29,9.86,12.4,13.4,-17.45,-32.49,6.5,-1.961,0.301,0.414
+120152,Kotak Large Cap Fund,Kotak Mahindra Mutual Fund,Large Cap,Direct,kotak large cap fund,2013-01-02,2026-12-02,3423,693.53,0.99,10.94,10.92,14.38,13.62,-16.63,-26.77,5.88,-2.004,0.37,0.497
+119160,Tata Large Cap Fund,Tata Mutual Fund,Large Cap,Direct,tata large cap fund,2013-01-02,2026-12-02,3424,621.1608,3.01,10.77,11.18,13.7,13.89,-16.79,-30.29,5.88,-2.065,0.383,0.502
+119528,Aditya Birla Sun Life Large Cap Fund,Aditya Birla Sun Life Mutual Fund,Large Cap,Direct,aditya birla sun life large cap fund,2013-01-02,2026-12-02,3423,611.35,1.05,10.5,10.8,13.33,13.37,-16.68,-31.14,6.18,-1.941,0.366,0.498
+119250,DSP Large Cap Fund,DSP Mutual Fund,Large Cap,Direct,dsp large cap fund,2013-01-02,2026-12-02,3426,540.812,1.38,11.53,12.14,12.61,12.91,-17.68,-30.29,5.63,-1.829,0.47,0.655
+120656,UTI - Large Cap Fund,UTI Mutual Fund,Large Cap,Direct,uti large cap fund,2013-01-02,2026-12-02,3424,314.0563,0.99,8.83,8.48,13.17,13.16,-19.22,-26.6,7.1,-1.916,0.205,0.283
+120586,ICICI Prudential Large Cap Fund (erstwhile Bluechip Fund),ICICI Prudential Mutual Fund,Large Cap,Direct,icici prudential large cap fund erstwhile bluechip fund,2013-01-02,2026-12-02,3424,126.08,-0.95,10.89,12.57,14.82,12.92,-15.39,-30.85,5.7,-1.844,0.5,0.692
+119598,SBI Large Cap Fund,SBI Mutual Fund,Large Cap,Direct,sbi large cap fund,2013-01-02,2026-12-02,3434,109.8236,3.24,10.15,10.8,13.51,13.06,-15.53,-29.21,5.4,-1.925,0.365,0.496
+118632,Nippon India Large Cap Fund,Nippon India Mutual Fund,Large Cap,Direct,nippon india large cap fund,2013-01-02,2026-12-02,3424,107.5015,2.15,12.26,14.87,15.84,14.04,-15.37,-34.89,5.09,-2.075,0.618,0.812
+118479,BANDHAN LARGE CAP FUND,Bandhan Mutual Fund,Large Cap,Direct,bandhan large cap fund,2013-01-02,2026-12-02,3434,98.016,5.77,13.85,12.02,14.81,13.99,-19.42,-26.77,6.5,-2.057,0.43,0.587
+119065,HDFC BSE Sensex Index Fund,HDFC Mutual Fund,Index/ETF,Direct,hdfc bse sensex index fund,2013-01-01,2026-12-02,3425,800.9707,-1.08,7.63,8.45,13.28,13.99,-16.11,-29.33,6.56,-1.971,0.199,0.283
+119648,Aditya Birla Sun Life Nifty 50 Index Fund,Aditya Birla Sun Life Mutual Fund,Index/ETF,Direct,aditya birla sun life nifty 50 index fund,2013-01-02,2026-12-02,3423,268.3672,-0.59,8.47,9.05,12.95,13.9,-15.94,-29.78,6.37,-1.974,0.24,0.337
+118581,Franklin India NSE Nifty 50 Index Fund,Franklin Templeton Mutual Fund,Index/ETF,Direct,franklin india nse nifty 50 index fund,2013-01-01,2026-12-02,3425,219.8729,-0.54,8.49,9.05,12.95,13.82,-15.82,-30.69,6.34,-1.959,0.241,0.339
+120716,UTI Nifty 50 Index Fund,UTI Mutual Fund,Index/ETF,Direct,uti nifty 50 index fund,2013-01-02,2026-12-02,3424,180.8462,-0.58,8.47,9.11,13.3,13.91,-15.91,-31.15,6.36,-1.976,0.244,0.342
+120684,ICICI Prudential Nifty Next 50 Index Fund,ICICI Prudential Mutual Fund,Index/ETF,Direct,icici prudential nifty next 50 index fund,2013-01-02,2026-12-02,3424,68.3607,6.64,14.47,12.03,13.45,17.87,-26.68,-33.6,10.05,-2.801,0.377,0.46
+118482,BANDHAN Nifty 50 Index Fund,Bandhan Mutual Fund,Index/ETF,Direct,bandhan nifty 50 index fund,2013-01-02,2026-12-02,3434,57.5523,-0.53,8.49,9.19,13.38,13.83,-15.69,-30.35,6.33,-1.962,0.245,0.342
+118741,Nippon India Index Fund - Nifty 50 Plan,Nippon India Mutual Fund,Index/ETF,Direct,nippon india index fund nifty 50,2013-01-02,2026-12-02,3424,47.4513,-0.49,8.52,9.12,13.24,13.9,-15.92,-30.97,6.34,-1.974,0.245,0.344
+147622,Motilal Oswal Nifty Midcap 150 Index Fund,Motilal Oswal Mutual Fund,Index/ETF,Direct,motilal oswal nifty midcap 150 index fund,2019-09-11,2026-12-02,1781,41.2784,2.22,12.16,15.21,,16.75,-21.02,-5.85,6.53,-2.681,0.561,0.683
+151160,HSBC NIFTY NEXT 50 Index Fund,HSBC Mutual Fund,Index/ETF,Direct,hsbc nifty next 50 index fund,2022-11-28,2026-12-02,988,32.2603,6.49,14.37,,,17.33,-26.59,-11.48,10.14,-2.721,0.514,0.62
+146381,DSP Nifty Next 50 Index Fund,DSP Mutual Fund,Index/ETF,Direct,dsp nifty next 50 index fund,2019-02-22,2026-12-02,1913,29.1642,6.83,14.65,12.22,,17.87,-26.61,-33.35,9.95,-2.8,0.386,0.471
+148745,Kotak Nifty Next 50 Index Fund,Kotak Mahindra Mutual Fund,Index/ETF,Direct,kotak nifty next 50 index fund,2021-03-17,2026-12-02,1406,21.5672,6.92,14.75,12.33,,17.85,-26.34,-11.49,9.78,-2.796,0.392,0.479
+148945,SBI Nifty Next 50 Index Fund,SBI Mutual Fund,Index/ETF,Direct,sbi nifty next 50 index fund,2021-05-26,2026-12-02,1371,20.4066,6.81,14.66,12.15,,17.82,-26.5,-11.97,9.93,-2.79,0.379,0.46
+118955,HDFC Flexi Cap Fund,HDFC Mutual Fund,Flexi Cap,Direct,hdfc flexi cap fund,2013-01-01,2026-12-02,3425,2425.877,6.71,15.93,18.45,17.23,12.79,-13.32,-36.43,4.19,-1.865,0.911,1.207
+120564,Aditya Birla Sun Life Flexi Cap Fund,Aditya Birla Sun Life Mutual Fund,Flexi Cap,Direct,aditya birla sun life flexi cap fund,2013-01-02,2026-12-02,3423,2295.74,9.11,15.03,13.16,14.99,13.74,-19.46,-29.42,6.14,-2.053,0.517,0.679
+118535,Franklin India Flexi Cap Fund,Franklin Templeton Mutual Fund,Flexi Cap,Direct,franklin india flexi cap fund,2013-01-01,2026-12-02,3425,1887.866,1.15,10.86,12.72,14.8,13.79,-17.65,-34.1,6.06,-2.084,0.486,0.632
+120662,UTI - Flexi Cap Fund.,UTI Mutual Fund,Flexi Cap,Direct,uti flexi cap fund.,2013-01-02,2026-12-02,3423,365.7611,3.91,8.87,5.6,13.5,13.53,-24.79,-22.58,9.82,-2.035,-0.0,-0.0
+118424,BANDHAN Flexi Cap Fund,Bandhan Mutual Fund,Flexi Cap,Direct,bandhan flexi cap fund,2013-01-02,2026-12-02,3434,245.825,3.96,11.51,11.05,12.83,13.39,-20.58,-28.8,6.76,-1.979,0.377,0.492
+119718,SBI FLEXICAP FUND,SBI Mutual Fund,Flexi Cap,Direct,sbi flexicap fund,2013-01-07,2026-12-02,3429,128.1043,1.47,8.69,9.47,13.36,12.73,-16.39,-27.58,5.84,-1.926,0.276,0.357
+119076,DSP Flexi Cap Fund,DSP Mutual Fund,Flexi Cap,Direct,dsp flexi cap fund,2013-01-02,2026-12-02,3426,121.697,4.07,11.05,11.18,15.36,14.3,-21.58,-20.84,7.05,-2.167,0.376,0.486
+120843,Quant Flexi Cap Fund,quant Mutual Fund,Flexi Cap,Direct,quant flexi cap fund,2013-01-07,2026-12-02,3427,120.8714,8.79,12.96,14.42,19.5,17.05,-24.71,-34.64,9.09,-2.661,0.513,0.636
+122639,Parag Parikh Flexi Cap Fund,PPFAS Mutual Fund,Flexi Cap,Direct,parag parikh flexi cap fund,2013-05-28,2026-12-02,3324,96.5098,1.86,12.41,12.54,18.08,11.45,-17.57,-21.55,4.91,-1.651,0.547,0.744
+129046,Motilal Oswal Flexi Cap Fund,Motilal Oswal Mutual Fund,Flexi Cap,Direct,motilal oswal flexi cap fund,2014-04-29,2026-12-02,3099,72.3512,4.8,16.5,14.37,13.84,16.26,-21.55,-30.42,8.27,-2.388,0.527,0.712
+140353,Edelweiss Flexi Cap Fund,Edelweiss Mutual Fund,Flexi Cap,Direct,edelweiss flexi cap fund,2016-11-28,2026-12-02,2470,47.689,3.64,14.02,14.04,16.74,14.46,-19.03,-29.17,6.21,-2.167,0.552,0.713
+144546,Tata Flexi Cap Fund,Tata Mutual Fund,Flexi Cap,Direct,tata flexi cap fund,2018-09-10,2026-12-02,2024,27.3203,-1.61,9.19,9.79,,13.13,-17.66,-23.62,6.31,-2.017,0.299,0.385
+120823,Quant Multi Cap Fund,quant Mutual Fund,Multi Cap,Direct,quant multi cap fund,2013-01-07,2026-12-02,3427,721.2167,6.69,7.75,10.65,18.57,17.42,-25.3,-30.2,10.68,-2.792,0.309,0.372
+148921,Aditya Birla Sun Life Multi-Cap Fund,Aditya Birla Sun Life Mutual Fund,Multi Cap,Direct,aditya birla sun life multi cap fund,2021-05-10,2026-12-02,1372,23.46,9.89,13.58,13.35,,14.28,-19.95,-5.64,6.19,-2.221,0.515,0.641
+149368,HDFC Multi Cap Fund,HDFC Mutual Fund,Multi Cap,Direct,hdfc multi cap fund,2021-12-10,2026-12-02,1226,20.308,0.3,9.95,15.24,,14.56,-20.2,-8.98,6.63,-2.266,0.625,0.777
+149303,BANDHAN MULTI CAP FUND,Bandhan Mutual Fund,Multi Cap,Direct,bandhan multi cap fund,2021-12-03,2026-12-02,1241,19.412,4.33,11.97,14.17,,13.3,-18.3,-5.58,5.5,-2.072,0.59,0.742
+149882,SBI MultiCap Fund,SBI Mutual Fund,Multi Cap,Direct,sbi multicap fund,2022-03-15,2026-12-02,1171,18.4675,3.97,12.2,13.45,,12.27,-15.11,-9.62,4.81,-1.932,0.577,0.727
+152094,Edelweiss Multi Cap Fund,Edelweiss Mutual Fund,Multi Cap,Direct,edelweiss multi cap fund,2023-10-30,2026-12-02,762,16.9957,7.36,14.66,,,15.17,-20.19,-7.13,6.2,-2.303,0.774,0.971
+151232,TATA MULTICAP FUND,Tata Mutual Fund,Multi Cap,Direct,tata multicap fund,2023-02-09,2026-12-02,936,16.5192,7.2,9.67,,,14.28,-22.39,-8.0,6.73,-2.226,0.53,0.636
+152739,Franklin India Multi Cap Fund,Franklin Templeton Mutual Fund,Multi Cap,Direct,franklin india multi cap fund,2024-07-29,2026-12-02,578,11.2764,3.66,,,,15.04,-18.68,-3.07,6.47,-2.291,-0.008,-0.011
+149669,Sundaram Multi Cap Fund (Formerly Known as Principal Multi Cap Growth Fund),Sundaram Mutual Fund,Multi Cap,Direct,sundaram multi cap fund formerly known as principal multi cap fund,2022-01-03,2026-12-02,1210,446.1264,1.72,11.02,11.43,,14.09,-19.45,-6.77,6.66,-2.212,0.396,0.497
+119354,Baroda BNP Paribas Multi Cap Fund,Baroda BNP Paribas Mutual Fund,Multi Cap,Direct,baroda bnp paribas multi cap fund,2013-01-02,2026-12-02,3424,344.4547,5.08,12.85,13.14,15.74,14.95,-20.79,-26.86,6.98,-2.367,0.485,0.591
+147183,ITI Multi Cap Fund,ITI Mutual Fund,Multi Cap,Direct,iti multi cap fund,2019-05-16,2026-12-02,1859,31.6811,15.56,15.69,16.53,,15.41,-23.09,-16.97,6.7,-2.397,0.672,0.818
+151443,BANK OF INDIA MULTI CAP FUND,Bank of India Mutual Fund,Multi Cap,Direct,bank of india multi cap fund,2023-03-06,2026-12-02,919,21.46,12.54,15.49,,,15.09,-20.31,-4.82,5.08,-2.375,1.033,1.19
+118668,Nippon India Growth Mid Cap Fund,Nippon India Mutual Fund,Mid Cap,Direct,nippon india mid cap fund,2013-01-02,2026-12-02,3424,4963.3374,6.12,14.59,18.11,19.08,16.11,-19.87,-26.0,5.78,-2.559,0.735,0.904
+118533,Franklin India Mid Cap Fund,Franklin Templeton Mutual Fund,Mid Cap,Direct,franklin india mid cap fund,2013-01-01,2026-12-02,3425,3162.9094,-0.49,12.4,13.94,15.25,15.42,-21.01,-31.21,6.46,-2.437,0.522,0.657
+119620,Aditya Birla Sun Life Midcap Fund,Aditya Birla Sun Life Mutual Fund,Mid Cap,Direct,aditya birla sun life midcap fund,2013-01-02,2026-12-02,3423,948.86,5.9,12.95,13.21,14.4,15.48,-21.87,-34.68,7.54,-2.472,0.478,0.597
+119178,Tata Mid Cap Fund,Tata Mutual Fund,Mid Cap,Direct,tata mid cap fund,2013-01-02,2026-12-02,3424,539.2054,5.3,12.83,15.17,17.69,15.44,-21.22,-25.91,6.39,-2.456,0.593,0.717
+120726,UTI - Mid Cap Fund,UTI Mutual Fund,Mid Cap,Direct,uti mid cap fund,2013-01-02,2026-12-02,3424,351.1309,3.06,10.17,11.67,15.13,15.1,-22.66,-28.96,7.52,-2.425,0.394,0.496
+119716,SBI MIDCAP FUND,SBI Mutual Fund,Mid Cap,Direct,sbi midcap fund,2013-01-02,2026-12-02,3434,267.1642,1.13,8.46,12.03,14.63,13.71,-17.88,-32.08,6.58,-2.224,0.436,0.539
+120841,Quant Mid Cap Fund,quant Mutual Fund,Mid Cap,Direct,quant mid cap fund,2013-01-07,2026-12-02,3427,242.7543,1.45,7.19,14.0,18.53,17.45,-25.95,-28.78,11.04,-2.709,0.484,0.6
+118989,HDFC Mid Cap Fund,HDFC Mutual Fund,Mid Cap,Direct,hdfc mid cap fund,2013-01-01,2026-12-02,3425,231.43,2.45,14.25,18.9,17.96,14.96,-16.76,-31.88,4.98,-2.339,0.825,1.021
+119071,DSP Midcap Fund,DSP Mutual Fund,Mid Cap,Direct,dsp midcap fund,2013-01-02,2026-12-02,3426,171.119,2.12,10.7,11.87,14.79,15.1,-21.41,-22.11,7.55,-2.373,0.406,0.519
+120505,Axis Midcap Fund,Axis Mutual Fund,Mid Cap,Direct,axis midcap fund,2013-01-02,2026-12-02,3432,146.93,9.75,15.64,13.52,19.07,14.51,-19.52,-16.38,6.37,-2.267,0.514,0.648
+140228,Edelweiss Mid Cap Fund,Edelweiss Mutual Fund,Mid Cap,Direct,edelweiss mid cap fund,2016-11-28,2026-12-02,2470,128.35,4.85,17.31,18.24,19.85,16.25,-20.06,-28.49,5.84,-2.543,0.736,0.913
+119581,Sundaram Mid Cap Fund,Sundaram Mutual Fund,Mid Cap,Direct,sundaram mid cap fund,2013-01-02,2026-12-02,3423,1625.9967,2.91,14.75,16.89,15.25,15.63,-20.69,-33.58,6.16,-2.469,0.685,0.859
+120164,Kotak Small Cap Fund,Kotak Mahindra Mutual Fund,Small Cap,Direct,kotak small cap fund,2013-01-02,2026-12-02,3424,323.67,8.95,9.68,11.68,18.0,14.34,-24.67,-29.25,8.83,-2.326,0.407,0.493
+120828,Quant Small Cap Fund,quant Mutual Fund,Small Cap,Direct,quant small cap fund,2013-01-07,2026-12-02,3423,308.7242,10.74,12.89,18.04,20.12,18.62,-25.17,-44.89,8.86,-3.002,0.657,0.769
+119212,DSP Small Cap Fund,DSP Mutual Fund,Small Cap,Direct,dsp small cap fund,2013-01-02,2026-12-02,3426,248.619,14.69,13.32,16.62,17.14,16.09,-24.14,-32.92,6.88,-2.587,0.655,0.802
+125497,SBI SMALL CAP FUND,SBI Mutual Fund,Small Cap,Direct,sbi small cap fund,2013-11-18,2026-12-02,3218,212.5871,9.34,10.23,13.04,18.91,13.65,-22.42,-25.36,7.73,-2.17,0.504,0.619
+118778,Nippon India Small Cap Fund,Nippon India Mutual Fund,Small Cap,Direct,nippon india small cap fund,2013-01-02,2026-12-02,3423,205.5898,8.98,11.72,17.9,21.16,16.31,-24.21,-36.59,7.63,-2.637,0.717,0.849
+118525,Franklin India Small Cap Fund,Franklin Templeton Mutual Fund,Small Cap,Direct,franklin india small cap fund,2013-01-01,2026-12-02,3425,199.7446,5.16,8.45,15.0,15.69,15.84,-24.12,-40.83,8.41,-2.561,0.573,0.693
+130503,HDFC Small Cap Fund,HDFC Mutual Fund,Small Cap,Direct,hdfc small cap fund,2014-06-30,2026-12-02,3056,155.584,-3.1,7.34,14.15,17.75,15.88,-22.61,-44.51,7.24,-2.546,0.523,0.643
+119556,Aditya Birla Sun Life Small Cap Fund,Aditya Birla Sun Life Mutual Fund,Small Cap,Direct,aditya birla sun life small cap fund,2013-01-07,2026-12-02,3420,116.1249,18.47,13.53,14.35,14.5,16.38,-26.17,-44.81,9.19,-2.648,0.523,0.629
+147946,BANDHAN Small Cap Fund,Bandhan Mutual Fund,Small Cap,Direct,bandhan small cap fund,2020-02-26,2026-12-02,1677,56.878,10.38,19.72,20.23,,16.56,-23.26,-9.9,7.88,-2.684,0.821,0.98
+146196,Edelweiss Small Cap Fund,Edelweiss Mutual Fund,Small Cap,Direct,edelweiss small cap fund,2019-02-14,2026-12-02,1921,52.839,8.79,12.03,15.92,,15.68,-22.86,-28.08,6.85,-2.512,0.628,0.769
+145206,Tata Small Cap Fund,Tata Mutual Fund,Small Cap,Direct,tata small cap fund,2018-11-13,2026-12-02,1984,42.786,1.63,7.64,13.36,,16.43,-30.9,-29.98,10.6,-2.668,0.468,0.569
+152237,Motilal Oswal Small Cap Fund,Motilal Oswal Mutual Fund,Small Cap,Direct,motilal oswal small cap fund,2023-12-29,2026-12-02,720,17.7931,21.8,21.4,,,17.28,-23.69,-9.69,7.88,-2.615,0.862,1.104
+118540,Franklin India ELSS Tax Saver Fund,Franklin Templeton Mutual Fund,ELSS,Direct,franklin india elss tax saver fund,2013-01-01,2026-12-02,3425,1688.8538,0.48,10.49,12.52,14.06,13.9,-17.72,-35.27,6.48,-2.099,0.471,0.613
+119723,SBI ELSS Tax Saver Fund,SBI Mutual Fund,ELSS,Direct,sbi elss tax saver fund,2013-01-02,2026-12-02,3434,482.7479,-0.91,12.6,15.49,15.42,13.41,-16.46,-32.6,5.79,-2.049,0.673,0.857
+120847,Quant ELSS Tax Saver Fund,quant Mutual Fund,ELSS,Direct,quant elss tax saver fund,2013-01-07,2026-12-02,3427,469.1772,10.16,12.52,14.58,20.77,17.33,-25.84,-30.81,9.1,-2.738,0.516,0.633
+120715,UTI ELSS Tax Saver Fund,UTI Mutual Fund,ELSS,Direct,uti elss tax saver fund,2013-01-02,2026-12-02,3424,235.5114,-0.18,7.98,8.27,13.13,13.48,-21.28,-26.64,8.19,-2.008,0.188,0.254
+119773,Kotak ELSS Tax Saver Fund,Kotak Mahindra Mutual Fund,ELSS,Direct,kotak elss tax saver fund,2013-01-02,2026-12-02,3424,146.845,6.06,11.84,12.89,15.8,14.36,-19.57,-25.73,6.33,-2.198,0.484,0.609
+111549,Quantum ELSS Tax Saver Fund,Quantum Mutual Fund,ELSS,Direct,quantum elss tax saver fund,2008-12-31,2026-12-02,4412,131.2,-1.21,9.74,11.58,11.7,12.82,-15.66,-37.14,5.42,-1.817,0.432,0.607
+119544,Aditya Birla Sun Life ELSS Tax Saver Fund,Aditya Birla Sun Life Mutual Fund,ELSS,Direct,aditya birla sun life elss tax saver fund,2013-01-02,2026-12-02,3423,72.26,3.11,11.73,9.71,12.15,13.24,-18.27,-27.58,6.63,-2.0,0.292,0.384
+133386,Motilal Oswal ELSS Tax Saver Fund,Motilal Oswal Mutual Fund,ELSS,Direct,motilal oswal elss tax saver fund,2015-01-22,2026-12-02,2920,65.2761,9.93,17.3,17.32,17.6,17.76,-27.71,-26.45,8.7,-2.735,0.644,0.818
+147481,Parag Parikh ELSS Tax Saver Fund,PPFAS Mutual Fund,ELSS,Direct,parag parikh elss tax saver fund,2019-07-26,2026-12-02,1810,33.551,-2.45,9.02,11.9,,11.47,-14.75,-12.9,5.18,-1.668,0.494,0.678
+149570,Sundaram ELSS Tax Saver Fund,Sundaram Mutual Fund,ELSS,Direct,sundaram elss tax saver fund,2022-01-03,2026-12-02,1210,553.1035,-1.76,8.6,9.95,,13.61,-16.66,-10.6,6.09,-2.074,0.304,0.395
+118866,Taurus ELSS Tax Saver Fund,Taurus Mutual Fund,ELSS,Direct,taurus elss tax saver fund,2013-01-02,2026-12-02,3425,218.46,7.67,11.4,13.09,14.53,13.66,-16.7,-29.55,5.26,-2.05,0.517,0.672
+150159,Baroda BNP Paribas ELSS Tax Saver Fund,Baroda BNP Paribas Mutual Fund,ELSS,Direct,baroda bnp paribas elss tax saver fund,2022-03-14,2026-12-02,1162,117.7394,3.88,13.28,14.81,,13.96,-17.34,-4.59,5.27,-2.117,0.618,0.783
+118968,HDFC Balanced Advantage Fund,HDFC Mutual Fund,Balanced Advantage,Direct,hdfc balanced advantage fund,2013-01-01,2026-12-02,3425,589.593,2.03,10.32,15.14,15.21,9.81,-10.18,-28.69,2.98,-1.455,0.858,1.054
+120377,ICICI Prudential Balanced Advantage Fund,ICICI Prudential Mutual Fund,Balanced Advantage,Direct,icici prudential balanced advantage fund,2013-01-02,2026-12-02,3424,91.59,5.77,11.29,11.44,12.02,6.64,-8.24,-18.76,1.99,-0.96,0.724,0.99
+120784,UTI - Unit Linked Insurance Plan,UTI Mutual Fund,Balanced Advantage,Direct,uti unit linked insurance,2013-01-09,2026-12-02,3419,47.742,3.53,7.99,6.5,8.2,5.76,-9.28,-14.94,2.62,-0.827,0.02,0.028
+126393,DSP Dynamic Asset Allocation Fund,DSP Mutual Fund,Balanced Advantage,Direct,dsp dynamic asset allocation fund,2014-02-07,2026-12-02,3131,35.125,7.33,11.29,10.02,10.3,6.09,-7.91,-8.69,2.01,-0.888,0.569,0.733
+146010,Tata Balanced Advantage Fund,Tata Mutual Fund,Balanced Advantage,Direct,tata balanced advantage fund,2019-01-29,2026-12-02,1930,23.7823,1.88,8.01,9.32,,7.31,-8.45,-11.15,2.59,-1.07,0.396,0.53
+139872,Motilal Oswal Balanced Advantage Fund,Motilal Oswal Mutual Fund,Balanced Advantage,Direct,motilal oswal balanced advantage fund,2016-09-28,2026-12-02,2507,23.0667,2.3,3.48,6.99,8.98,11.67,-26.53,-16.09,11.62,-1.729,0.094,0.13
+148053,Tata Multi Asset Allocation Fund,Tata Mutual Fund,Multi Asset,Direct,tata multi asset allocation fund,2020-03-12,2026-12-02,1657,27.9251,1.02,11.68,11.99,,8.95,-10.27,-2.81,2.91,-1.35,0.614,0.78
+151792,Edelweiss Multi Asset Allocation Fund,Edelweiss Mutual Fund,Multi Asset,Direct,edelweiss multi asset allocation fund,2023-06-26,2026-12-02,832,12.7899,6.4,7.4,,,1.93,-1.77,5.73,0.16,-0.252,0.495,0.62
+152474,Quantum Multi Asset Allocation Fund,Quantum Mutual Fund,Multi Asset,Direct,quantum multi asset allocation fund,2024-03-07,2026-12-02,672,12.37,-0.4,8.08,,,7.81,-10.49,-4.12,3.48,-1.128,0.23,0.303
+118474,BANDHAN Arbitrage Fund,Bandhan Mutual Fund,Arbitrage,Direct,bandhan arbitrage fund,2013-01-17,2026-12-02,3423,38.3511,6.52,7.29,6.83,6.32,1.02,-0.43,3.41,0.05,-0.114,0.205,0.302
+118585,Nippon India Arbitrage Fund,Nippon India Mutual Fund,Arbitrage,Direct,nippon india arbitrage fund,2013-01-03,2026-12-02,3422,31.4023,6.74,7.31,6.87,6.47,1.03,-0.45,3.61,0.05,-0.115,0.295,0.447
+119526,ADITYA BIRLA SUN LIFE ARBITRAGE FUND,Aditya Birla Sun Life Mutual Fund,Arbitrage,Direct,aditya birla sun life arbitrage fund,2013-01-02,2026-12-02,3423,31.3694,6.75,7.42,6.9,6.38,1.05,-0.47,3.53,0.05,-0.119,0.316,0.467
+142283,DSP Arbitrage fund,DSP Mutual Fund,Arbitrage,Direct,dsp arbitrage fund,2018-01-29,2026-12-02,2177,17.091,6.55,7.22,6.74,6.23,1.06,-0.43,3.25,0.05,-0.122,0.174,0.26
+152109,Parag Parikh Arbitrage Fund,PPFAS Mutual Fund,Arbitrage,Direct,parag parikh arbitrage fund,2023-11-03,2026-12-02,757,12.3083,6.54,6.97,,,1.22,-0.57,6.17,0.08,-0.148,0.313,0.406
+119861,Tata Liquid Fund,Tata Mutual Fund,Liquid,Direct,tata liquid fund,2013-01-02,2026-12-02,4486,4544.6565,6.55,6.91,6.48,6.13,0.16,-0.05,2.62,0.0,0.004,-8.637,-9.926
+118577,Franklin India Liquid Fund,Franklin Templeton Mutual Fund,Liquid,Direct,franklin india liquid fund,2012-12-31,2026-12-02,4295,4330.6194,6.63,6.95,6.5,6.17,0.16,-0.04,2.58,0.0,0.005,-8.815,-12.593
+140196,Edelweiss Liquid Fund,Edelweiss Mutual Fund,Liquid,Direct,edelweiss liquid fund,2016-11-27,2026-12-02,3162,3722.7771,6.6,6.95,6.51,68.27,0.15,-0.06,2.7,0.0,0.004,-10.894,-9.588
+143269,Parag Parikh Liquid Fund,PPFAS Mutual Fund,Liquid,Direct,parag parikh liquid fund,2018-05-14,2026-12-02,2414,1591.5966,6.51,6.66,6.2,,0.19,-0.04,3.0,0.0,0.004,-6.185,-7.57
+120197,ICICI Prudential Liquid Fund -,ICICI Prudential Mutual Fund,Liquid,Direct,icici prudential liquid fund,2013-01-01,2026-12-02,4379,425.9574,6.52,6.89,6.45,6.1,0.16,-0.04,2.62,0.0,0.004,-9.47,-10.865
+103734,Quantum Liquid Fund,Quantum Mutual Fund,Liquid,Direct,quantum liquid fund,2006-04-09,2026-12-02,6112,38.2037,5.95,6.45,6.12,5.63,0.21,-0.04,2.77,0.0,0.005,-4.527,-6.466
+120754,ICICI Prudential Short Term Fund,ICICI Prudential Mutual Fund,Short Duration,Direct,icici prudential short term fund,2013-01-02,2026-12-02,3360,71.1051,4.95,7.46,7.05,7.47,1.02,-0.71,3.3,0.11,-0.122,0.584,0.658
+118987,HDFC Corporate Bond Fund,HDFC Mutual Fund,Corporate Bond,Direct,hdfc corporate bond fund,2013-01-01,2026-12-02,3362,35.2578,3.25,6.72,6.1,6.95,1.29,-1.54,2.05,0.35,-0.186,-0.261,-0.257
+120692,ICICI Prudential Corporate Bond Fund,ICICI Prudential Mutual Fund,Corporate Bond,Direct,icici prudential corporate bond fund,2013-01-03,2026-12-02,3360,33.6397,4.43,7.08,6.62,7.13,1.02,-1.01,3.12,0.15,-0.137,0.173,0.185
+135916,BANDHAN Corporate Bond Fund,Bandhan Mutual Fund,Corporate Bond,Direct,bandhan corporate bond fund,2016-01-13,2026-12-02,2643,21.3158,4.82,6.97,6.09,6.73,1.01,-1.57,1.71,0.28,-0.131,-0.392,-0.379
+144646,DSP Corporate Bond Fund,DSP Mutual Fund,Corporate Bond,Direct,dsp corporate bond fund,2018-09-11,2026-12-02,1996,17.6877,5.81,7.4,6.12,,1.26,-3.18,0.06,0.58,-0.167,-0.261,-0.18
+149361,Tata Corporate Bond Fund,Tata Mutual Fund,Corporate Bond,Direct,tata corporate bond fund,2021-12-07,2026-12-02,1210,13.4854,3.98,7.0,6.16,,1.14,-1.69,2.85,0.32,-0.158,-0.242,-0.248
+143241,Union Corporate Bond Fund,Union Mutual Fund,Corporate Bond,Direct,union corporate bond fund,2018-06-01,2026-12-02,2057,16.5539,3.02,6.64,5.73,,1.2,-1.5,1.6,0.31,-0.168,-0.581,-0.591
+119099,DSP Gilt Fund,DSP Mutual Fund,Gilt,Direct,dsp gilt fund,2013-01-02,2026-12-02,3368,104.6984,2.72,6.25,5.61,6.6,3.2,-4.2,-1.84,0.98,-0.482,-0.246,-0.32
+119707,SBI GILT FUND,SBI Mutual Fund,Gilt,Direct,sbi gilt fund,2013-01-03,2026-12-02,3369,73.3937,4.12,6.54,6.32,6.86,2.42,-3.23,-0.85,0.65,-0.339,-0.061,-0.083
+119116,HDFC Gilt Fund,HDFC Mutual Fund,Gilt,Direct,hdfc gilt fund,2013-01-01,2026-12-02,3362,60.193,2.63,5.97,5.21,5.34,2.52,-2.98,-0.89,0.87,-0.373,-0.474,-0.622
+119277,DSP World Gold Mining Overseas Equity Omni FoF,DSP Mutual Fund,Gold,Direct,dsp world gold mining overseas equity omni fof,2013-01-03,2026-12-02,3249,55.5913,4.69,44.67,25.97,16.44,34.46,-38.2,-40.08,15.89,-4.782,0.713,1.074
+119781,Kotak Gold Fund,Kotak Mahindra Mutual Fund,Gold,Direct,kotak gold fund,2013-01-02,2026-12-02,3375,49.9545,-3.35,23.84,19.79,14.98,18.71,-31.47,-18.04,7.41,-2.654,0.738,0.896
+119132,HDFC Gold ETF Fund of Fund,HDFC Mutual Fund,Gold,Direct,hdfc gold etf fund of fund,2013-01-01,2026-12-02,3426,38.5576,-3.56,23.93,20.0,14.78,18.62,-31.64,-18.18,7.68,-2.635,0.747,0.893
+119646,Aditya Birla Sun Life MNC Fund,Aditya Birla Sun Life Mutual Fund,Sectoral/Thematic,Direct,aditya birla sun life mnc fund,2013-01-02,2026-12-02,3423,1422.28,-5.49,5.22,6.25,9.34,12.19,-22.18,-23.61,9.26,-1.93,0.037,0.048
+119783,SBI HEALTHCARE OPPORTUNITIES FUND,SBI Mutual Fund,Sectoral/Thematic,Direct,sbi healthcare opportunities fund,2013-01-02,2026-12-02,3433,650.529,30.82,25.02,21.45,16.36,13.01,-17.42,-18.1,5.32,-1.847,1.084,1.547
+120587,ICICI Prudential FMCG Fund,ICICI Prudential Mutual Fund,Sectoral/Thematic,Direct,icici prudential fmcg fund,2013-01-02,2026-12-02,3423,458.29,-12.47,-2.84,5.78,10.76,12.21,-32.85,-24.16,12.69,-1.677,-0.0,-0.0
+120833,Quant Infrastructure Fund,quant Mutual Fund,Sectoral/Thematic,Direct,quant infrastructure fund,2013-01-07,2026-12-02,3427,43.9644,4.32,11.9,14.84,20.79,20.16,-27.08,-37.92,10.52,-3.191,0.481,0.584
+142388,Edelweiss Recently Listed IPO Fund,Edelweiss Mutual Fund,Sectoral/Thematic,Direct,edelweiss recently listed ipo fund,2018-02-27,2026-12-02,2158,37.4391,29.7,17.11,11.74,,17.48,-29.72,-23.87,12.78,-2.823,0.365,0.45
+107745,Aditya Birla Sun Life ELSS Tax Saver Fund,Aditya Birla Sun Life Mutual Fund,ELSS,Regular,aditya birla sun life elss tax saver fund,2008-03-10,2026-12-02,4604,64.11,2.36,10.92,8.88,11.16,13.23,-18.5,-49.85,6.91,-2.001,0.233,0.307
+133385,Motilal Oswal ELSS Tax Saver Fund,Motilal Oswal Mutual Fund,ELSS,Regular,motilal oswal elss tax saver fund,2015-01-22,2026-12-02,2920,56.0775,8.67,15.93,15.93,16.13,17.76,-27.89,-27.45,9.08,-2.74,0.575,0.73
+151471,NAVI ELSS TAX SAVER NIFTY50 INDEX FUND,Navi Mutual Fund,ELSS,Direct,navi elss tax saver nifty50 index fund,2023-03-21,2026-12-02,910,15.6306,-0.62,8.43,,,12.89,-15.48,-10.95,6.12,-1.794,0.506,0.709
+135601,PGIM India ELSS Tax Saver Fund,PGIM India Mutual Fund,ELSS,Direct,pgim india elss tax saver fund,2015-12-14,2026-12-02,2703,42.92,5.46,10.15,11.19,15.15,13.39,-17.01,-30.92,5.45,-2.008,0.392,0.521
+141070,Quantum ELSS Tax Saver Fund,Quantum Mutual Fund,ELSS,Regular,quantum elss tax saver fund,2017-04-01,2026-12-02,2383,123.13,-2.39,8.48,10.55,10.23,12.82,-17.03,-37.47,6.05,-1.822,0.358,0.502
+149569,Sundaram ELSS Tax Saver Fund,Sundaram Mutual Fund,ELSS,Regular,sundaram elss tax saver fund,2022-01-03,2026-12-02,1210,513.4586,-2.32,8.01,9.33,,13.61,-16.88,-11.12,6.24,-2.077,0.262,0.34
+100480,Taurus ELSS Tax Saver Fund,Taurus Mutual Fund,ELSS,Regular,taurus elss tax saver fund,2006-04-03,2026-12-02,5087,198.74,7.02,10.72,12.38,13.8,13.66,-17.01,-57.47,5.44,-2.053,0.469,0.61
+103166,Aditya Birla Sun Life Flexi Cap Fund,Aditya Birla Sun Life Mutual Fund,Flexi Cap,Regular,aditya birla sun life flexi cap fund,2006-04-03,2026-12-02,5087,2032.37,8.27,14.13,12.25,13.97,13.74,-19.75,-61.18,6.4,-2.058,0.457,0.6
+151895,Bajaj Finserv Flexi Cap Fund,Bajaj Finserv Mutual Fund,Flexi Cap,Direct,bajaj finserv flexi cap fund,2023-08-16,2026-12-02,810,17.289,11.0,16.7,,,13.17,-17.53,-1.78,5.02,-2.03,0.864,1.074
+150387,Baroda BNP Paribas Flexi Cap Fund,Baroda BNP Paribas Mutual Fund,Flexi Cap,Direct,baroda bnp paribas flexi cap fund,2022-08-22,2026-12-02,1053,17.2332,3.29,10.95,,,13.95,-20.4,-8.28,5.91,-2.172,0.555,0.667
+150385,Baroda BNP Paribas Flexi Cap Fund,Baroda BNP Paribas Mutual Fund,Flexi Cap,Regular,baroda bnp paribas flexi cap fund,2022-08-22,2026-12-02,1053,16.2603,2.08,9.63,,,13.95,-20.81,-9.4,6.53,-2.178,0.456,0.548
+140355,Edelweiss Flexi Cap Fund,Edelweiss Mutual Fund,Flexi Cap,Regular,edelweiss flexi cap fund,2016-11-28,2026-12-02,2470,40.43,2.19,12.33,12.27,15.04,14.46,-19.55,-30.46,6.81,-2.176,0.442,0.57
+101762,HDFC Flexi Cap Fund,HDFC Mutual Fund,Flexi Cap,Regular,hdfc flexi cap fund,2006-04-03,2026-12-02,5087,2199.488,6.04,15.18,17.68,16.43,12.79,-13.45,-55.8,4.3,-1.868,0.859,1.137
+151379,ITI Flexi Cap Fund,ITI Mutual Fund,Flexi Cap,Direct,iti flexi cap fund,2023-02-22,2026-12-02,926,22.4966,17.37,17.95,,,15.39,-21.44,-6.05,5.57,-2.366,1.104,1.314
+151377,ITI Flexi Cap Fund,ITI Mutual Fund,Flexi Cap,Regular,iti flexi cap fund,2023-02-22,2026-12-02,926,21.1101,15.64,16.08,,,15.39,-22.03,-7.62,6.19,-2.374,0.992,1.18
+129048,Motilal Oswal Flexi Cap Fund,Motilal Oswal Mutual Fund,Flexi Cap,Regular,motilal oswal flexi cap fund,2014-04-29,2026-12-02,3099,64.5328,3.91,15.51,13.4,12.83,16.26,-22.4,-31.03,8.69,-2.392,0.473,0.639
