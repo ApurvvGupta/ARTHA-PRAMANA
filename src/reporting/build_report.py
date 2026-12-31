@@ -84,7 +84,7 @@ def build_report() -> Path:
     ar = bench["comparison"][2]
 
     doc = Document()
-    doc.core_properties.title = "ARTHA-PRAMANA: NISM Ideathon 2026 Project Report"
+    doc.core_properties.title = "ARTHA-PRAMANA: Evidence-Based Mutual Fund Goal Planning and Mis-Selling Prevention for Retail Investors"
     doc.core_properties.author = "Apurv Gupta, Aditya Kumar Mishra, Vanshika Somvanshi"
     doc.core_properties.subject = "NISM Ideathon 2026 | Rajiv Gandhi Institute of Petroleum Technology, Bengaluru"
     doc.core_properties.comments = ""
@@ -121,9 +121,9 @@ def build_report() -> Path:
     p_title.paragraph_format.line_spacing = 1.15
     p_title.paragraph_format.space_before = Pt(0)
     p_title.paragraph_format.space_after = Pt(2)
-    rt = p_title.add_run("ARTHA-PRAMANA: Tax- and Risk-Aware Mutual Fund Goal Planner for Indian Investors")
+    rt = p_title.add_run("ARTHA-PRAMANA: Evidence-Based Mutual Fund Goal Planning and Mis-Selling Prevention for Retail Investors")
     rt.font.name = "Times New Roman"
-    rt.font.size = Pt(15)
+    rt.font.size = Pt(14.5)
     rt.font.bold = True
     rt.font.color.rgb = NAVY
 

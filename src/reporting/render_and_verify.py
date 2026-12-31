@@ -37,10 +37,12 @@ function Invoke-ComRetry([scriptblock]$fn) {{
 
 $pptApp = New-Object -ComObject PowerPoint.Application
 $pptApp.DisplayAlerts = 1
+$pptApp.Visible = 1
 $pres = $null
 try {{
-    $pres = Invoke-ComRetry {{ $pptApp.Presentations.Open('{PPTX_PATH}', $true, $false, $false) }}
+    $pres = Invoke-ComRetry {{ $pptApp.Presentations.Open('{PPTX_PATH}', $true, $false, $true) }}
     Invoke-ComRetry {{ $pres.SaveAs('{PPT_PDF}', 32) }} | Out-Null
+    Start-Sleep -Milliseconds 600
 }} finally {{
     if ($pres) {{ try {{ Invoke-ComRetry {{ $pres.Close() }} }} catch {{}} }}
     try {{ $pptApp.Quit() }} catch {{}}

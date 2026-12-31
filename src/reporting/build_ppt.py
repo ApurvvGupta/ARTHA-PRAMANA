@@ -63,7 +63,7 @@ def _new_prs() -> Presentation:
     prs = Presentation()
     prs.slide_width = Inches(13.333)
     prs.slide_height = Inches(7.5)
-    prs.core_properties.title = "ARTHA-PRAMANA - NISM Ideathon 2026 Presentation"
+    prs.core_properties.title = "ARTHA-PRAMANA: Evidence-Based Mutual Fund Goal Planning and Mis-Selling Prevention for Retail Investors"
     prs.core_properties.author = "Apurv Gupta, Aditya Kumar Mishra, Vanshika Somvanshi"
     prs.core_properties.subject = "NISM Ideathon 2026 | Rajiv Gandhi Institute of Petroleum Technology, Bengaluru"
     prs.core_properties.comments = ""
@@ -204,12 +204,12 @@ def _build_slide_01_title(prs: Presentation, ins: dict, meta: dict) -> None:
 
     _tb(s, 0.65, 0.48, 8.2, 0.30, "National Institute of Securities Markets (NISM) - Ideathon 2026", sz=13.5, bold=True, color=C_BLUE)
     _tb(
-        s, 0.65, 0.92, 7.55, 1.25,
-        "ARTHA-PRAMANA\nTax- and Risk-Aware Mutual Fund Goal Planner\nfor Indian Retail Investors",
-        sz=27, bold=True, color=C_NAVY, ls=1.14,
+        s, 0.65, 0.90, 7.65, 1.42,
+        "ARTHA-PRAMANA\nEvidence-Based Mutual Fund Goal Planning and Mis-Selling Prevention for Retail Investors",
+        sz=24.5, bold=True, color=C_NAVY, ls=1.14,
     )
     _tb(
-        s, 0.65, 2.38, 7.55, 0.72,
+        s, 0.65, 2.42, 7.55, 0.72,
         "Helping families move away from finfluencer hype, F&O losses, and hidden Regular-plan fees using live AMFI fund data and Indian income tax rules (Themes 1, 2 and 4).",
         sz=13.5, color=C_CHARCOAL, ls=1.24,
     )

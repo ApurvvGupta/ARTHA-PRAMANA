@@ -1,6 +1,6 @@
 # ARTHA-PRAMANA (NISM Ideathon 2026)
 
-Tax- and risk-aware mutual fund goal planner and portfolio audit tool for Indian investors and SEBI Registered Investment Advisers (Themes 1, 2 and 4).
+Evidence-Based Mutual Fund Goal Planning and Mis-Selling Prevention for Retail Investors (Themes 1, 2 and 4).
 
 - **Live Deployed Web Application:** https://artha-pramana.onrender.com *(first load after idle may take ~45s on Render free tier)*
 - **GitHub Repository:** https://github.com/ApurvvGupta/ARTHA-PRAMANA
